@@ -17,4 +17,4 @@ Step-by-step instructions from the 101 help center (4 articles, in Russian).
 - [Как разговаривать с помощником и проверять результат действий](https://101-app.com/help/app/integrations/voice-assistant) — Голосовой разговор с помощником и отправка записанного голосового сообщения — разные режимы. Кнопка разговора относится к беседе с помощником, в которой вам разрешено отвечать. В обычной переписке с участником она не появляется.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

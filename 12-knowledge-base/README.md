@@ -18,4 +18,4 @@ Step-by-step instructions from the 101 help center (5 articles, in Russian).
 - [Как создать базу знаний и открыть её содержание](https://101-app.com/help/app/knowledge/wiki) — В базе знаний можно хранить инструкции и другие рабочие тексты. Эта статья описывает работу в браузере.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

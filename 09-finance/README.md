@@ -37,4 +37,4 @@ Step-by-step instructions from the 101 help center (13 articles, in Russian).
 - [Как записать оплату налога и подготовить данные по кредиту](https://101-app.com/help/app/finance/taxes-loans) — В Фонде компании можно отражать внутренние расходы обычными отчётами и переводами. Учёт налоговых обязательств и кредита требует согласованного порядка; отдельный налоговый расчёт или кредитный график этими событиями не создаётся.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

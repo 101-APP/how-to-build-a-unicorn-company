@@ -24,4 +24,4 @@ Step-by-step instructions from the 101 help center (7 articles, in Russian).
 - [Как поделиться графиком и отключить публичную ссылку](https://101-app.com/help/app/planning/gantt/public-gantt) — Публичная ссылка позволяет открыть график без входа в 101. Перед включением доступа проверьте, что эти данные можно передавать внешнему получателю.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

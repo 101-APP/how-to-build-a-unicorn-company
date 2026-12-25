@@ -19,6 +19,15 @@
 - [AI assistant](13-ai/README.md): AI does routine actions by chat or voice; a human checks the result.
 - [Integrations and API](14-integrations/README.md): The system connects to the tools the team already uses.
 
+## Cases
+
+- [Construction and renovation company](cases/construction/README.md): the path of one order from lead to profit, mapped to chapters, with AI prompts.
+- [All cases](cases/README.md)
+
+## Get 101
+
+- [Install links and AI connectors](GET-101.md): website, App Store, Google Play, ChatGPT plugin, MCP address.
+
 ## Appendix
 
 - [Subscription and payment](appendix/billing/README.md)

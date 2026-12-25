@@ -29,4 +29,4 @@ Step-by-step instructions from the 101 help center (10 articles, in Russian).
 - [История, завершение и запись видеовстреч](https://101-app.com/help/app/communication/meetings/recordings) — Где посмотреть историю видеовстреч в задачах 101, как записать или завершить звонок и где проверить отметку о записи.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

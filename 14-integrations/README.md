@@ -29,4 +29,4 @@ Step-by-step instructions from the 101 help center (13 articles, in Russian).
 - [Как связать папку Яндекс.Диска с проектом и работать с файлами](https://101-app.com/help/app/connections/yandex-disk) — Интеграция связывает одну папку Яндекс.Диска с активным проектом 101. В окне интеграции можно проверить, какая папка привязана к выбранному проекту.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

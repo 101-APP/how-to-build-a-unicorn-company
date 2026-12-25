@@ -28,4 +28,4 @@ Step-by-step instructions from the 101 help center (13 articles, in Russian).
 - [Как настроить рабочую неделю и открыть исключения](https://101-app.com/help/app/tasks/working-hours) — В разделе «Рабочее время» задают рабочие дни и интервалы доступности. Он содержит недельное расписание и отдельные исключения для конкретных дат.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

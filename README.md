@@ -37,6 +37,17 @@ This is not a promise of a valuation. It is the set of rules a company needs bef
 
 Appendix: [Subscription and payment](appendix/billing/README.md) · [Troubleshooting](appendix/troubleshooting/README.md)
 
+## Cases by industry
+
+A case shows how one kind of business applies the manual, step by step.
+
+- [Construction and renovation company](cases/construction/README.md): leads, estimates, customers, crews, materials, schedule, money, documents.
+- [All cases and how to add one](cases/README.md)
+
+## Get 101
+
+[Website](https://101-app.com) · [App Store](https://apps.apple.com/app/id1455342906) · [Google Play](https://play.google.com/store/apps/details?id=ru.app101) · [Web app](https://101-app.com/my-profile/login) · [all links and AI connectors](GET-101.md)
+
 ## Twelve rules in one screen
 
 1. One workspace instead of chats and spreadsheets.

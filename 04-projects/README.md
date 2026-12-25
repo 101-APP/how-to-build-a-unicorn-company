@@ -29,4 +29,4 @@ Step-by-step instructions from the 101 help center (9 articles, in Russian).
 - [Как подключить прайс к проекту](https://101-app.com/help/app/projects/project-settings/project-price) — Прайс выбирается в сведениях о проекте. После привязки его название отображается в карточке проекта.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

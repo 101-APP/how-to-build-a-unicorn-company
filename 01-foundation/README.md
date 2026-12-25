@@ -37,4 +37,4 @@ Step-by-step instructions from the 101 help center (17 articles, in Russian).
 - [Как открыть 101 на компьютере и в браузере телефона](https://101-app.com/help/app/start/first-steps/web) — Откройте веб-версию 101 в браузере. Если вход уже выполнен, вы попадёте в свой профиль. Для работы с вашей компанией используйте тот аккаунт, которому предоставлен доступ.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

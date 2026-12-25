@@ -44,4 +44,4 @@ Step-by-step instructions from the 101 help center (20 articles, in Russian).
 - [Что проверить перед отражением возврата денег](https://101-app.com/help/app/accounting/special-cases/refund) — Сначала определите, что произошло: вы возвращаете остаток аванса заказчику или поставщик возвращает деньги за материалы. Для этих случаев нужны разные изменения учёта.
 
 ---
-[Back to contents](../README.md)
+[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
