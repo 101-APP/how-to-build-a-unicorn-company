@@ -1,3 +1,10 @@
+---
+title: "Projects and cost structure: how to do it in 101"
+description: "The project is the unit of profit: everything is attached to it. 9 step-by-step guides."
+keywords: "101, construction ERP, projects and cost structure"
+lang: en
+---
+
 # 4. Projects and cost structure
 
 > The project is the unit of profit: everything is attached to it.
@@ -9,24 +16,27 @@
 - Each category defines which sources of line items are allowed.
 - Finished projects are archived, not deleted.
 
-## How it is done in practice
+## All guides in this chapter (9)
 
-Step-by-step instructions from the 101 help center (9 articles, in Russian).
+### Project
 
-**expense-categories**
+- [How to create a project](project-settings/create.md) — To create a project, enter a name and select a customer. The customer must be a member of the selected company: a search match alone is not enough.
+- [How to find a project and change its details](project-settings/project-card.md) — Depending on access, the project card links to events, expense categories, the balance chart and documents. The customer can view their project's expenses.
+- [How to add a customer](project-settings/add-customer.md) — Add or invite the customer to your company, then select them in the Customer field when creating a project. Creating a project and granting access are separate.
+- [How to attach a price list to a project](project-settings/project-price.md) — A price list is selected in the project details. Once attached, its name is shown in the project card.
+- [Additional project properties (custom fields)](project-settings/project-fields.md) — Which additional property types projects have, how to create a field and fill in a value, who sees the data and how to use fields to link other systems.
+- [How to close a project, archive it and restore it](project-settings/archive.md) — A project can't be deleted, but it can be archived, keeping its events, settlements and balances. To start over, delete the events, then archive the project.
 
-- [Как скопировать статьи расходов из другого проекта](https://101-app.com/help/app/projects/expense-categories/copy-categories) — Если подходящие статьи уже настроены в другом проекте, их можно дублировать в текущий. В форме выбираются конкретные статьи и показывается их распределение наценки и прибыли.
-- [Как создать и настроить статью расходов](https://101-app.com/help/app/projects/expense-categories/expense-categories) — Статья расходов помогает разделять учёт внутри проекта: например, на работы, материалы и транспорт. В её настройках выбираются допустимые источники позиций для смет и отчётов, а также способы начисления прибыли.
-- [Как выбрать разрешённые источники позиций](https://101-app.com/help/app/projects/expense-categories/position-rules) — Как выбрать источники позиций в статье расходов и связать режим только прайса с разрешением ручных позиций и изменением расценок.
+### Expense categories
 
-**project-settings**
+- [How to copy expense categories from another project](expense-categories/copy-categories.md) — If suitable categories are already set up in another project, duplicate them into the current one. Pick specific categories and see their markup and profit split.
+- [How to create and set up an expense category](expense-categories/expense-categories.md) — Expense categories separate accounting within a project, such as labor, materials and transport. Choose item sources for estimates and reports and how profit accrues.
+- [How to choose the allowed item sources](expense-categories/position-rules.md) — How to choose item sources in an expense category and link price-list-only mode with permission for manual items and rate changes.
 
-- [Как добавить заказчика](https://101-app.com/help/app/projects/project-settings/add-customer) — Добавьте или пригласите заказчика в компанию, затем выберите его в поле «Заказчик» при создании проекта. Создание проекта и предоставление доступа — разные действия.
-- [Как завершить проект, перенести в архив и вернуть обратно](https://101-app.com/help/app/projects/project-settings/archive) — Как удалить проект: удалить его нельзя, но можно архивировать, сохранив связанные события, расчёты и балансы. Если нужно начать заново, удалите события и затем перенесите проект в архив.
-- [Как создать проект](https://101-app.com/help/app/projects/project-settings/create) — Для создания проекта укажите название и выберите заказчика. Заказчик должен быть участником выбранной компании: одного совпадения в поиске недостаточно.
-- [Как найти проект и изменить его сведения](https://101-app.com/help/app/projects/project-settings/project-card) — В зависимости от доступа в карточке можно перейти к событиям, статьям расходов, графику баланса и документам. Общий фотоальбом и видеонаблюдение используются, если соответствующие ссылки добавлены. Заказчик может просматривать расходы своего проекта и формировать доступные документы. Состав полей и разделов зависит от прав.
-- [Дополнительные свойства проекта (кастомные поля)](https://101-app.com/help/app/projects/project-settings/project-fields) — Какие типы дополнительных свойств есть в проекте, как создать поле и заполнить значение, кто видит данные и как использовать поля для связи с другими системами.
-- [Как подключить прайс к проекту](https://101-app.com/help/app/projects/project-settings/project-price) — Прайс выбирается в сведениях о проекте. После привязки его название отображается в карточке проекта.
+## Workflows that use this chapter
+
+- [Open a project: customer, team, expense categories, price list](../workflows/03-open-a-project.md)
+- [Close the project: documents, customer reports, archive](../workflows/08-documents-and-closing.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [3. Sales and CRM](../03-sales-and-crm/README.md) · Next: [5. Price lists, templates and estimates](../05-pricing-and-estimates/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

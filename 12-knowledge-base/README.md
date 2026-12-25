@@ -1,3 +1,10 @@
+---
+title: "Knowledge base: how to do it in 101"
+description: "What the company knows is written down and has an access level. 5 step-by-step guides."
+keywords: "101, construction ERP, knowledge base"
+lang: en
+---
+
 # 12. Knowledge base
 
 > What the company knows is written down and has an access level.
@@ -8,14 +15,17 @@
 - Working access and a public link are configured separately.
 - Work specifications in the price list link to knowledge-base pages.
 
-## How it is done in practice
+## All guides in this chapter (5)
 
-Step-by-step instructions from the 101 help center (5 articles, in Russian).
-- [Как читать вложенные страницы базы знаний](https://101-app.com/help/app/knowledge/page-tree) — База знаний может содержать страницы, вложенные одна в другую. На родительской странице они представлены отдельными строками с названием и значком документа. Вложенная страница открывает собственное содержание.
-- [Как написать и оформить страницу](https://101-app.com/help/app/knowledge/pages) — Содержание страницы состоит из блоков: абзацев, заголовков и других элементов. Эта инструкция описывает ввод и оформление текста в браузере на компьютере.
-- [Как выбрать уровень доступа к базе знаний](https://101-app.com/help/app/knowledge/permissions) — «Права доступа» определяют рабочий доступ участников к базе знаний. Публичная ссылка настраивается отдельно. Инструкция относится к веб-версии.
-- [Где находятся настройки публичной ссылки](https://101-app.com/help/app/knowledge/public-page) — Публичная ссылка предназначена для просмотра материала без авторизации. Это отдельная настройка от рабочего доступа участников базы знаний.
-- [Как создать базу знаний и открыть её содержание](https://101-app.com/help/app/knowledge/wiki) — В базе знаний можно хранить инструкции и другие рабочие тексты. Эта статья описывает работу в браузере.
+- [How to create a knowledge base](wiki.md) — A knowledge base can store instructions and other working texts. This article describes how to work with it in a browser.
+- [How to write and format a page](pages.md) — Page content is made of blocks: paragraphs, headings, and other elements. Learn how to enter and format text in a browser on a computer.
+- [How to choose a knowledge base access level](permissions.md) — Access permissions define how members work with a knowledge base. The public link is configured separately. This guide covers the web version.
+- [Where to find public link settings](public-page.md) — A public link lets people view material without signing in. It is configured separately from the working access of knowledge base members.
+- [How to read nested knowledge base pages](page-tree.md) — A knowledge base can contain pages nested inside one another. A parent page shows them as separate rows, and each nested page opens its own content.
+
+## Workflows that use this chapter
+
+- [Close the project: documents, customer reports, archive](../workflows/08-documents-and-closing.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [11. Communication and meetings](../11-communication/README.md) · Next: [13. AI assistant](../13-ai/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

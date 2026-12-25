@@ -1,3 +1,10 @@
+---
+title: "Integrations and API: how to do it in 101"
+description: "The system connects to the tools the team already uses. 13 step-by-step guides."
+keywords: "101, construction ERP, integrations and api"
+lang: en
+---
+
 # 14. Integrations and API
 
 > The system connects to the tools the team already uses.
@@ -8,25 +15,29 @@
 - A public API and an MCP server make the company's data available to AI models.
 - Telephony has its own rights, team, working hours and call routing.
 
-## How it is done in practice
+## All guides in this chapter (13)
 
-Step-by-step instructions from the 101 help center (13 articles, in Russian).
-- [Как подключить 1С](https://101-app.com/help/app/connections/01a15fb7-5b3c-7468-ace6-60542f31deb9) — Подключение интеграции 101 с 1С через техподдержку: как получить расширение, установить его с администратором и войти в аккаунт 101.
-- [Как подключить и использовать amoCRM](https://101-app.com/help/app/connections/amocrm) — Как связать amoCRM с проектами и контрагентами 101, работать с документами и настроить создание проекта по этапу сделки, если продажи ведёте в amoCRM.
-- [Как подключить и использовать Битрикс24](https://101-app.com/help/app/connections/bitrix24) — Приложение 101 для Битрикс24 связывает карточки CRM с контрагентами и проектами 101. Сотрудник может видеть доступную информацию 101 в Битрикс24, формировать предусмотренные документы, использовать шаблоны расходов и запускать создание проекта роботом.
+### Telephony
 
-**calls**
+- [Connection request](calls/request-telephony.md) — Where to find the form for connecting MTS Exolve in 101, which contact phone to give, and what to do after you send the request.
+- [Choosing and buying a number](calls/choose-phone-number.md) — Where to buy a company number in 101, how to find the digits you want, compare the connection and monthly fees, and when the money is charged.
+- [Telephony permissions](calls/telephony-permissions.md) — How to let an employee receive and make calls, open the whole company's call log, or access telephony settings. Two ways to change permissions.
+- [Team and working hours](calls/incoming-calls-and-working-hours.md) — Where the 101 telephony team comes from, who can be added to a call, and why an employee with incoming call permission may miss a call.
+- [Incoming call routing](calls/incoming-call-routing.md) — How to send business-hours calls to a chosen employee, set the answer wait time, and test the route without a real call before saving the map.
 
-- [Заявка на подключение](https://101-app.com/help/app/connections/calls/01a27b32-918e-7369-b4e7-df8f2071c8df) — Где найти форму для подключения МТС Exolve в 101, какой телефон указать для связи и что делать после отправки заявки.
-- [Выбор и покупка номера](https://101-app.com/help/app/connections/calls/01a27b38-a662-705a-a1e3-b2a5e5620379) — Где купить номер компании в 101, как найти нужные цифры, сравнить стоимость подключения и плату за месяц и когда спишутся деньги.
-- [Права телефонии](https://101-app.com/help/app/connections/calls/01a27b3b-5466-73cd-9bef-c045af47094e) — Как разрешить сотруднику входящие и исходящие звонки, открыть журнал всей компании или дать доступ к настройкам телефонии. Два способа изменить права.
-- [Команда и часы работы](https://101-app.com/help/app/connections/calls/01a27b3d-736e-7226-ad0d-da78d767bc5b) — Откуда в телефонии 101 берётся команда, кого можно добавить к звонку и почему сотрудник с правом на входящие может пропустить вызов.
-- [Маршрутизация входящих](https://101-app.com/help/app/connections/calls/01a27b3f-5e93-7102-89d9-99a0fba6c86b) — Как направить звонки в рабочее время выбранному сотруднику, задать время ожидания и проверить маршрут без реального вызова до сохранения карты.
-- [Плагин ChatGPT (OpenAI)](https://101-app.com/help/app/connections/chatgpt-plugin) — Пошаговая инструкция для телефона и компьютера: подключение плагина 101 к ChatGPT, первые запросы, голосовая работа и помощь при ошибках.
-- [Claude (Anthropic), Grok (xAI) и другие нейросети](https://101-app.com/help/app/connections/mcp) — Пошаговое подключение Claude, Grok, ChatGPT, Codex и других помощников к 101: куда вставить адрес, как войти и проверить доступ.
-- [Как начать работу с API (программным доступом) 101](https://101-app.com/help/app/connections/public-api) — Публичное API 101 позволяет подключить к 101 собственный сервис, корпоративную систему или автоматизацию. Интеграция обращается к методам по HTTPS, получает структурированные ответы и выполняет действия в пределах прав авторизованного пользователя.
-- [Как подключить телефонию](https://101-app.com/help/app/connections/telephony) — Как подключить приложение МТС Exolve к компании в 101, проверить номер и настроить уведомления о звонках. Сколько стоят номер и звонки, как пополнить баланс.
-- [Как связать папку Яндекс.Диска с проектом и работать с файлами](https://101-app.com/help/app/connections/yandex-disk) — Интеграция связывает одну папку Яндекс.Диска с активным проектом 101. В окне интеграции можно проверить, какая папка привязана к выбранному проекту.
+- [How to connect 1C](1c-accounting.md) — Connecting the 101 integration with 1C through technical support: how to get the extension, install it with an administrator, and sign in to 101.
+- [How to connect telephony](telephony.md) — How to connect an MTS Exolve application to your company in 101, check the number and set up call notifications. Number and call costs and how to top up.
+- [How to connect and use amoCRM](amocrm.md) — How to link amoCRM with 101 projects and counterparties, work with documents, and create a project from a deal stage if you sell in amoCRM.
+- [How to connect and use Bitrix24](bitrix24.md) — The 101 app for Bitrix24 links CRM cards with 101 counterparties and projects, generates documents, and lets a robot create projects.
+- [Claude (Anthropic), Grok (xAI) и другие нейросети](mcp.md) — Step-by-step connection of Claude, Grok, ChatGPT, Codex, and other assistants to 101: where to paste the address, how to sign in, and how to check access.
+- [How to get started with the 101 API](public-api.md) — The 101 public API connects your own service, corporate system, or automation to 101 over HTTPS, within the permissions of the authorized user.
+- [How to link a Yandex Disk folder to a project and work with files](yandex-disk.md) — The integration links one Yandex Disk folder to an active 101 project. In the integration window you can check which folder is linked to the selected project.
+- [Плагин ChatGPT (OpenAI)](chatgpt-plugin.md) — Step-by-step instructions for phones and computers: connect the 101 plugin to ChatGPT, send your first requests, use voice, and troubleshoot errors.
+
+## Workflows that use this chapter
+
+- [From lead to deal: CRM pipeline, sources, distribution and KPI](../workflows/02-lead-to-deal.md)
+- [Automate with AI and integrations](../workflows/09-ai-and-integrations.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [13. AI assistant](../13-ai/README.md) · Next: [Subscription and payment](../appendix/billing/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

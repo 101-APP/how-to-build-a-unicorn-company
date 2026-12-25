@@ -1,3 +1,10 @@
+---
+title: "Tasks and execution: how to do it in 101"
+description: "A task has one assignee, a deadline, a source and an accepted result. 13 step-by-step guides."
+keywords: "101, construction ERP, tasks and execution"
+lang: en
+---
+
 # 8. Tasks and execution
 
 > A task has one assignee, a deadline, a source and an accepted result.
@@ -10,22 +17,25 @@
 - Time spent is tracked; working hours and exceptions are configured.
 - Who sees a task is a decision, not an accident.
 
-## How it is done in practice
+## All guides in this chapter (13)
 
-Step-by-step instructions from the 101 help center (13 articles, in Russian).
-- [Как создать задачу и назначить исполнителя](https://101-app.com/help/app/tasks/create-task) — Создание задачи в профиле и проекте: исполнитель, проверяющий, сроки и описание. После сохранения можно добавить блокирующие задачи и зависимости.
-- [Как организовать комплектацию и закупки задачами из сметы](https://101-app.com/help/app/tasks/procurement) — Пошаговый пример комплектации: задачи закупок по позициям сметы, исполнители, сроки заказа и доставки, согласование замен и приёмка.
-- [Как настроить повторяющуюся задачу](https://101-app.com/help/app/tasks/recurrence) — Настройте дату и интервал повтора. Узнайте, почему повтор недоступен при зависимостях и как удалить их из полей «Блокирует» и «Зависит от».
-- [Кто видит задачу, описание и связанные события](https://101-app.com/help/app/tasks/task-access) — Права автора, исполнителя, проверяющего и наблюдателей; почему доступ к задаче не открывает автоматически событие, переписку или Фонд компании.
-- [Как открыть карточку задачи, добавить дату и проверить проект](https://101-app.com/help/app/tasks/task-details) — В карточке задачи находятся название, статус, исполнитель, проект, описание и файлы. Дополнительные поля позволяют указать дату, время, проверяющего и наблюдателей, а также настроить связи «Блокирует» и «Зависит от».
-- [Как найти задачи с помощью фильтров](https://101-app.com/help/app/tasks/task-filters) — Фильтры помогают отобрать задачи по участникам, датам, источникам и статусу. Условия зависят от того, где открыт список.
-- [Как настроить блокирующие задачи и зависимости](https://101-app.com/help/app/tasks/task-links) — Свяжите разовые задачи через поля «Блокирует» и «Зависит от»: настройка, проверка завершения, удаление связи и ограничения.
-- [Как оформить описание задачи и обсуждать результат](https://101-app.com/help/app/tasks/task-page) — Требования, списки действий и критерии приёмки в описании задачи; комментарии и файлы для обсуждения, сохранение и доступ.
-- [Как менять статус задачи и принимать результат](https://101-app.com/help/app/tasks/task-progress) — Статусы задачи, пауза, отправка на проверку и приёмка результата. Почему зависимую задачу нельзя завершить, пока не выполнены все блокирующие задачи.
-- [Как привязать задачу к чату, проекту, фонду, событию или позиции](https://101-app.com/help/app/tasks/task-sources) — Создание задач из сообщений, смет и строк событий; выбор проекта и Фонда компании; переход к источнику и проверка доступа.
-- [Как открыть список задач и карточку задачи](https://101-app.com/help/app/tasks/task-views) — В разделе задач можно найти нужную запись и открыть её карточку. В проверенном веб-интерфейсе задачи проекта показаны списком.
-- [Как учитывать время работы над задачей](https://101-app.com/help/app/tasks/time-tracking) — Как запустить и остановить счётчик задачи, исключить ожидание и перерывы, посмотреть итог и отличить фактическое время от расписания.
-- [Как настроить рабочую неделю и открыть исключения](https://101-app.com/help/app/tasks/working-hours) — В разделе «Рабочее время» задают рабочие дни и интервалы доступности. Он содержит недельное расписание и отдельные исключения для конкретных дат.
+- [How to create a task and assign an assignee](create-task.md) — Creating a task in a profile and a project: assignee, reviewer, deadlines and description. After saving, you can add blocking tasks and dependencies.
+- [How to write a task description and discuss the result](task-page.md) — Requirements, action lists and acceptance criteria in the task description; comments and files for discussion, saving and access.
+- [How to open a task card, add a date and check the project](task-details.md) — The task card holds the name, status, assignee, project, description and files. Extra fields add date, time, reviewer, watchers and dependencies.
+- [How to find tasks using filters](task-filters.md) — Filters help you select tasks by participants, dates, sources and status. The conditions depend on where the list is open.
+- [How to change a task status and accept the result](task-progress.md) — Task statuses, pausing, sending for review and accepting the result. Why a dependent task cannot be completed until all blocking tasks are done.
+- [How to open the task list and a task card](task-views.md) — In the tasks section you can find a record and open its card. In the verified web interface, project tasks are shown as a list.
+- [Who can see a task, its description and linked events](task-access.md) — Permissions of the creator, assignee, reviewer and watchers, and why task access does not automatically open the event, chat or Company Fund.
+- [Working week and exceptions](working-hours.md) — The "Working hours" section sets working days and availability intervals. It contains a weekly schedule and separate exceptions for specific dates.
+- [How to track time spent on a task](time-tracking.md) — How to start and stop a task timer, exclude waiting and breaks, view the total and tell actual time apart from the schedule.
+- [How to set up a recurring task](recurrence.md) — Set the date and repeat interval. Learn why recurrence is unavailable with dependencies and how to remove them from the Blocks and Depends on fields.
+- [How to organize fit-out and procurement with tasks from an estimate](procurement.md) — A step-by-step fit-out example: procurement tasks for estimate items, assignees, order and delivery deadlines, approval of substitutions and acceptance.
+- [How to set up blocking tasks and dependencies](task-links.md) — Link one-off tasks through the Blocks and Depends on fields: setup, completion checks, removing a link and limitations.
+- [How to link a task to a chat, project, fund, event or item](task-sources.md) — Creating tasks from messages, estimates and event lines, choosing a project and Company Fund, going to the source and checking access.
+
+## Workflows that use this chapter
+
+- [Plan the work: Gantt chart, tasks and procurement](../workflows/05-plan-and-assign.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [7. Schedule and plan versus fact](../07-planning/README.md) · Next: [9. Balances, profit and the company fund](../09-finance/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

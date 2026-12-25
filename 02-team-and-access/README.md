@@ -1,3 +1,10 @@
+---
+title: "Team, roles and access: how to do it in 101"
+description: "Access is designed, not granted by default. 10 step-by-step guides."
+keywords: "101, construction ERP, team, roles and access"
+lang: en
+---
+
 # 2. Team, roles and access
 
 > Access is designed, not granted by default.
@@ -10,28 +17,31 @@
 - A counterparty card and a login account solve different problems.
 - When a person leaves, access ends but the settlement history stays.
 
-## How it is done in practice
+## All guides in this chapter (10)
 
-Step-by-step instructions from the 101 help center (10 articles, in Russian).
+### Company
 
-**access**
+- [Company management and owner authority](company/management.md) — In the phone app a company has one owner. Others are added to the company and given access to projects and the Company Fund; membership alone is not full access.
+- [Switch companies and accounts](company/switch.md) — A company and an account are different things. One account can belong to several companies, so you usually do not need to sign out to work with another company.
 
-- [Как управлять участниками Фонда компании](https://101-app.com/help/app/team/access/fund-members) — Участие в Фонде компании и доступ к проектам проверяются отдельно. В списке Фонда могут оставаться участники, связанные с ним через события или роль.
-- [От чего зависит доступ: компания, проект и права на конкретные данные](https://101-app.com/help/app/team/access/permissions) — Доступ определяет, какие данные участник видит и что может с ними делать. Эти права различаются: возможность открыть событие не означает право подтвердить его, а просмотр прайса — возможность изменить цены. Проверяйте доступ к компании, конкретному проекту и нужному действию.
-- [Как добавить участников проекта и назначить руководителя](https://101-app.com/help/app/team/access/project-members) — Руководитель проверяет события и управляет участниками проекта. Доступ к проекту позволяет работать с его данными; возможность подать отчёт и доступ к общей истории и балансам проверяются отдельно.
-- [Участники проекта](https://101-app.com/help/app/team/access/project-participants) — Какие данные видят руководитель, партнёр, заказчик, сотрудник, поставщик и подрядчик в проекте. Как предоставить партнёру полный или ограниченный доступ.
-- [Показать заказчику данные проекта](https://101-app.com/help/app/team/access/share-project-data) — Как выбрать между доступом заказчика к проекту и отправкой отчёта: проверить права, видимость данных и необходимость отдельного файла.
+### Counterparties
 
-**company**
+- [Revoke access and keep history](contacts/remove-access.md) — In the phone app, closing access keeps the balance history. Deleting a card is a separate action, available for an uninvited counterparty with no linked events.
+- [Find, create and invite a counterparty](contacts/add-contact.md) — You can find a counterparty among 101 users or add one manually, then invite them to work together. Search first to avoid creating a duplicate.
+- [Edit and link a counterparty card](contacts/contact-card.md) — A virtual card is created manually; a card added via global search is linked to an account. Check the existing card and invitation before creating a duplicate.
 
-- [Как устроены управление компанией и полномочия владельца](https://101-app.com/help/app/team/company/management) — В приложении на телефоне у компании один владелец. Для совместного ведения дел другого участника добавляют в компанию и предоставляют доступ к нужным проектам и Фонду компании. Участие в компании само по себе не означает доступ ко всем проектам. Полномочия владельца и руководителя проекта различаются.
-- [Как переключаться между компаниями и аккаунтами](https://101-app.com/help/app/team/company/switch) — Компания и аккаунт — разные вещи. Один аккаунт может участвовать в нескольких компаниях. Сначала проверьте компанию: для работы с другой компанией обычно не нужно выходить из аккаунта.
+### Access
 
-**contacts**
+- [Company, project and data access](access/permissions.md) — Access determines what data a member sees and what they can do with it. Check access to the company, the specific project and the action you need.
+- [Add members and appoint a manager](access/project-members.md) — The project manager checks events and manages members. Project access lets you work with its data; submitting reports and seeing history are checked separately.
+- [Manage Company Fund members](access/fund-members.md) — Company Fund membership and project access are checked separately. The Fund list may keep members linked to it through events or a role.
+- [Project members](access/project-participants.md) — What data the manager, partner, customer, employee, supplier and contractor see in a project. How to give a partner full or limited access.
+- [Show project data to a customer](access/share-project-data.md) — How to choose between giving a customer project access and sending a report: check permissions, data visibility and whether a separate file is needed.
 
-- [Как найти, создать и пригласить контрагента](https://101-app.com/help/app/team/contacts/add-contact) — Контрагента можно найти среди пользователей 101 или добавить вручную, а затем пригласить к совместной работе. Сначала проверьте поиск, чтобы не создавать дубликат.
-- [Как изменить карточку и связать её с пользователем](https://101-app.com/help/app/team/contacts/contact-card) — Виртуальная карточка создана вручную и не связана с пользователем. Карточка, добавленная через глобальный поиск, связана с аккаунтом. Личные данные связанного аккаунта меняет сам пользователь в разделе «Учётная запись 101». Не создавайте дубликат без проверки существующей карточки и приглашения.
-- [Как прекратить доступ и что будет с историей расчётов](https://101-app.com/help/app/team/contacts/remove-access) — В приложении на телефоне закрытие доступа сохраняет балансовую историю. Удаление карточки — отдельное действие: оно доступно для неприглашённого контрагента без связанных событий; для заказчика также требуется изменить связь с проектом. Не удаляйте финансовые события только ради удаления карточки.
+## Workflows that use this chapter
+
+- [Set up a company in 101](../workflows/01-set-up-the-company.md)
+- [Open a project: customer, team, expense categories, price list](../workflows/03-open-a-project.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [1. Foundation: one workspace for the whole company](../01-foundation/README.md) · Next: [3. Sales and CRM](../03-sales-and-crm/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

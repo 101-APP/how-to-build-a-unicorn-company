@@ -1,3 +1,10 @@
+---
+title: "Foundation: one workspace for the whole company: how to do it in 101"
+description: "A company starts scaling the day its work stops living in private chats and spreadsheets. 17 step-by-step guides."
+keywords: "101, construction ERP, foundation: one workspace for the whole company"
+lang: en
+---
+
 # 1. Foundation: one workspace for the whole company
 
 > A company starts scaling the day its work stops living in private chats and spreadsheets.
@@ -9,32 +16,34 @@
 - Assign responsibilities explicitly and begin with a small set of clear actions.
 - Inviting a person does not mean showing them all company data.
 
-## How it is done in practice
+## All guides in this chapter (17)
 
-Step-by-step instructions from the 101 help center (17 articles, in Russian).
+### First steps
 
-**account**
+- [Free training](first-steps/free-training.md) — How to take two free sessions with a 101 expert, prepare for the meeting, join as a whole team and find the training recording in your account.
+- [Turnkey implementation](first-steps/turnkey-implementation.md) — How the 101 ERP system is implemented for a construction company: a free meeting with an expert, price agreement, system setup and team training.
+- [How the 101 ERP system works](first-steps/overview.md) — 101 brings together sales, estimates, members, materials, schedules and finance. An apartment renovation example shows the path from a CRM lead to site profit.
+- [Everyday tasks in 101](first-steps/everyday-tasks.md) — How to move from the usual Excel export to the result you need: check settlements and events, show a project to a customer or get a file.
+- [Create a company using chat](first-steps/create-company.md) — A company in 101 is a workspace for a tradesperson or a team. After you sign up, the chat helps you create it: the assistant answers questions and controls the app.
+- [First project: from team invite to report](first-steps/first-project.md) — Start with one project and prepare the members, accounting and first work result step by step. Creating a project, adding people and recording work are separate.
+- [Accept a company invitation](first-steps/join.md) — An invitation applies to your existing account, so you do not need a new one. In the phone app, if you pick the company after sign-in, sign out and sign back in.
+- [Find sections and go back](first-steps/navigation.md) — In the 101 web version, the menu layout depends on screen width. On a computer the main sections are on the left; in a phone browser, at the bottom and in "More".
+- [Joint work: team and customer](first-steps/team-adoption.md) — Tradespeople can report work and purchases, and the project lead can check them. Access to commercial data depends on permissions, so assign duties explicitly.
+- [Open 101 on computer and phone](first-steps/web.md) — Open the 101 web version in a browser. If you are already signed in, you land in your profile. Use the account that has been granted access to your company.
+- [Sign up and sign in](first-steps/sign-in.md) — If you have forgotten your password, use "Forgot password" and the recovery instructions.
 
-- [Как изменить почту и номер телефона](https://101-app.com/help/app/start/account/contacts) — Для замены телефона в этом же разделе нажмите «Изменить» рядом с телефоном, введите номер, нажмите «Подтвердить номер» и введите код. Новый контакт не должен быть занят другой учётной записью 101.
-- [Как удалить учётную запись и чем это отличается от выхода](https://101-app.com/help/app/start/account/delete-account) — Удаление учётной записи необратимо: оно затрагивает участие во всех компаниях и аннулирует подписку. Выход из аккаунта и удаление приложения не равнозначны удалению учётной записи.
-- [Удалится ли информация при удалении приложения](https://101-app.com/help/app/start/account/device-data) — Удаление приложения с телефона не удаляет данные учётной записи, сохранённые в 101. Приложение на устройстве и ваша учётная запись — разные вещи.
-- [Как восстановить или изменить пароль](https://101-app.com/help/app/start/account/password) — Сверьте контакт до запроса кода: восстановление относится к указанному аккаунту. Если код не приходит, откройте проверки доставки кода.
-- [Как выбрать язык, тему и настройки приложения](https://101-app.com/help/app/start/account/preferences) — В веб-версии язык и оформление доступны из меню пользователя. На телефоне для них есть отдельный экран «Настройки».
-- [Как заполнить профиль и личные данные](https://101-app.com/help/app/start/account/profile) — Как добавить фото, заполнить ФИО, контакты и никнейм в 101 на компьютере и телефоне. Правила никнейма, настройка поиска, страна и переход к реквизитам.
+### Personal settings
 
-**first-steps**
+- [Change email and phone number](account/contacts.md) — To replace your phone number, tap "Change" next to it, enter the number, tap "Confirm number" and enter the code. The new contact must not belong to another account.
+- [Delete account vs. sign out](account/delete-account.md) — Deleting an account is irreversible: it affects your membership in all companies and cancels your subscription. Signing out or removing the app is not the same.
+- [Data after removing the app](account/device-data.md) — Removing the app from your phone does not delete the account data stored in 101. The app on your device and your account are separate things.
+- [Reset or change password](account/password.md) — Check the contact before requesting a code: recovery applies to the account you specify. If the code does not arrive, open the code delivery checks.
+- [Language, theme and settings](account/preferences.md) — In the web version, language and appearance are in the user menu. On a phone, they are on a separate "Settings" screen.
+- [Fill in your profile and personal details](account/profile.md) — How to add a photo, full name, contacts and a nickname in 101 on a computer and a phone. Nickname rules, search settings, country and company details.
 
-- [Бесплатное обучение](https://101-app.com/help/app/start/first-steps/01a17f0f-fbda-727f-95fb-613c7218d7a0) — Как пройти два бесплатных занятия с экспертом 101, подготовиться к встрече, участвовать всей командой и найти запись обучения в своём аккаунте.
-- [Внедрение под ключ](https://101-app.com/help/app/start/first-steps/01a25005-8c0c-70df-8236-6ed59d3852cd) — Как проходит внедрение ERP-системы 101 для строительной компании. Бесплатная встреча с экспертом, согласование стоимости, настройка и обучение команды.
-- [Как создать компанию с помощью чата](https://101-app.com/help/app/start/first-steps/create-company) — Компания в 101 — рабочее пространство для мастера или команды. После регистрации чат поможет создать компанию и начать работу: помощник отвечает на вопросы и управляет приложением.
-- [Привычные задачи в 101](https://101-app.com/help/app/start/first-steps/everyday-tasks) — Как перейти от привычной выгрузки в Excel к нужному результату: проверить расчёты и события, показать проект заказчику или получить файл.
-- [Первый проект: от приглашения команды до отчёта](https://101-app.com/help/app/start/first-steps/first-project) — Начните с одного проекта и последовательно подготовьте участников, учёт и первый результат работы. Создание проекта, подключение людей и запись выполненных работ — отдельные действия.
-- [Как принять приглашение в компанию](https://101-app.com/help/app/start/first-steps/join) — Если вы уже работаете в другой компании, приглашение относится к вашей учётной записи: создавать новую не требуется. Если в приложении на телефоне выбор компании появляется после входа, откройте «Настройки» → «Выйти» и снова войдите в существующий аккаунт. Расположение переключателя компании зависит от версии приложения.
-- [Где находятся разделы и как вернуться назад](https://101-app.com/help/app/start/first-steps/navigation) — В веб-версии 101 расположение меню зависит от ширины экрана. На компьютере основные разделы находятся слева, а в браузере телефона — на нижней панели и в меню «Ещё».
-- [Как устроена ERP-система 101](https://101-app.com/help/app/start/first-steps/overview) — 101 объединяет продажи, сметы, участников, материалы, график работ и финансы. На примере ремонта квартиры разбираем путь от заявки в CRM до прибыли по объекту.
-- [Как зарегистрироваться и войти в свой аккаунт](https://101-app.com/help/app/start/first-steps/sign-in) — Если пароль забыт, используйте «Не помню пароль» и инструкцию восстановления.
-- [Как организовать совместную работу команды и заказчика](https://101-app.com/help/app/start/first-steps/team-adoption) — Мастер может самостоятельно отчитываться о выполненных работах и закупках, а ответственный за проект — проверять сведения. Доступ к коммерческим данным зависит от прав: приглашение участника не означает раскрытие ему всех данных компании. Распределяйте обязанности явно и начинайте с небольшого набора понятных действий.
-- [Как открыть 101 на компьютере и в браузере телефона](https://101-app.com/help/app/start/first-steps/web) — Откройте веб-версию 101 в браузере. Если вход уже выполнен, вы попадёте в свой профиль. Для работы с вашей компанией используйте тот аккаунт, которому предоставлен доступ.
+## Workflows that use this chapter
+
+- [Set up a company in 101](../workflows/01-set-up-the-company.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Next: [2. Team, roles and access](../02-team-and-access/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

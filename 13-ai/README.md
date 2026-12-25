@@ -1,3 +1,10 @@
+---
+title: "AI assistant: how to do it in 101"
+description: "AI does routine actions by chat or voice; a human checks the result. 4 step-by-step guides."
+keywords: "101, construction ERP, ai assistant"
+lang: en
+---
+
 # 13. AI assistant
 
 > AI does routine actions by chat or voice; a human checks the result.
@@ -8,13 +15,16 @@
 - Voice commands are followed by checking what was actually done.
 - AI usage has a balance and a visible spending history.
 
-## How it is done in practice
+## All guides in this chapter (4)
 
-Step-by-step instructions from the 101 help center (4 articles, in Russian).
-- [Как проверить остаток и историю расхода ИИ-токенов](https://101-app.com/help/app/integrations/ai-balance) — Остаток AI-токенов и история списаний показывают доступный запас и его расход. Не путайте доступный остаток с суммой отдельной покупки.
-- [Начисление и списание AI-токенов](https://101-app.com/help/app/integrations/ai-token-accrual-and-spending) — Узнайте, какой пакет AI-токенов начисляется ежемесячно, когда он сгорает и как списываются купленные токены.
-- [Как пользоваться ИИ-помощником в чате 101](https://101-app.com/help/app/integrations/assistant) — Как выбрать ИИ-помощника 101: для изучения приложения используйте встроенный веб-чат, а для привычной работы — плагин ChatGPT.
-- [Как разговаривать с помощником и проверять результат действий](https://101-app.com/help/app/integrations/voice-assistant) — Голосовой разговор с помощником и отправка записанного голосового сообщения — разные режимы. Кнопка разговора относится к беседе с помощником, в которой вам разрешено отвечать. В обычной переписке с участником она не появляется.
+- [How to check AI token balance and history](ai-balance.md) — Your AI token balance and charge history show what you have available and how it is spent. Don't confuse the available balance with a single purchase.
+- [How to use the AI assistant in the 101 chat](assistant.md) — How to choose a 101 AI assistant: use the built-in web chat to learn the app, and the ChatGPT plugin for everyday work.
+- [How to talk to the assistant and check results](voice-assistant.md) — A voice conversation with the assistant and a recorded voice message are different modes. The conversation button appears only in an assistant chat.
+- [AI token credits and charges](ai-token-accrual-and-spending.md) — Learn what AI token package is credited each month, when it expires, and how purchased tokens are spent.
+
+## Workflows that use this chapter
+
+- [Automate with AI and integrations](../workflows/09-ai-and-integrations.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [12. Knowledge base](../12-knowledge-base/README.md) · Next: [14. Integrations and API](../14-integrations/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

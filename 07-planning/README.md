@@ -1,3 +1,10 @@
+---
+title: "Schedule and plan versus fact: how to do it in 101"
+description: "A plan is useful only if it is compared with fact, in time and in money. 7 step-by-step guides."
+keywords: "101, construction ERP, schedule and plan versus fact"
+lang: en
+---
+
 # 7. Schedule and plan versus fact
 
 > A plan is useful only if it is compared with fact, in time and in money.
@@ -9,19 +16,22 @@
 - Progress is tracked per estimate line.
 - The customer can see the schedule through a public link that can be switched off.
 
-## How it is done in practice
+## All guides in this chapter (7)
 
-Step-by-step instructions from the 101 help center (7 articles, in Russian).
+### Gantt chart
 
-**gantt**
+- [How to move an event and change its duration on the chart](gantt/gantt-edit.md) — In the web version on a computer, you can change event dates right on the Gantt chart by moving the whole bar or dragging its edge. Editing permission is required.
+- [How to create an estimate on the Gantt chart](gantt/gantt-estimate.md) — On a computer, you can start an estimate by picking a date on the project timeline. You fill in a draft first, then the event is created.
+- [How to view the balance and weather next to the chart](gantt/gantt-panels.md) — On a project's Gantt chart you can open an extra panel above the events showing balance, plan/actual or weather, in the web version on computer and phone.
+- [How to compare plan and actual for cost and profit](gantt/gantt-plan-fact.md) — The Plan/Actual panel on the Gantt chart compares money figures by date: cost to the customer or profit, in the web version on computer and phone.
+- [How to read the Gantt chart and choose the scale](gantt/gantt.md) — How to view a project's estimates, reports and tasks on the Gantt chart, choose the scale and set which task types the filter shows.
+- [How to share the chart and turn off the public link](gantt/public-gantt.md) — A public link opens the chart without signing in to 101. Before enabling access, check that this data may be shared with an external recipient.
+- [Estimate item progress](gantt/estimate-progress.md) — Create a report with items from an estimate, enter the completed quantity and check the completion percentage on the Gantt chart in the 101 web version.
 
-- [Прогресс позиций сметы](https://101-app.com/help/app/planning/gantt/estimate-progress) — Создайте отчёт с позициями из сметы, укажите выполненный объём и проверьте процент выполнения на графике Ганта. Инструкция для веб-версии 101.
-- [Как читать график Ганта и выбирать масштаб](https://101-app.com/help/app/planning/gantt/gantt) — Как смотреть сметы, отчёты и задачи проекта на графике Ганта, выбрать масштаб и настроить виды задач в фильтре.
-- [Как перенести событие и изменить его длительность в графике](https://101-app.com/help/app/planning/gantt/gantt-edit) — В веб-версии на компьютере сроки события можно изменить прямо в графике Ганта: перенести всю полосу на другую дату или передвинуть её край. Для изменения нужны права на редактирование события.
-- [Как создать смету на графике Ганта](https://101-app.com/help/app/planning/gantt/gantt-estimate) — На компьютере смету можно начать с выбора даты на временной шкале проекта. Сначала заполняется черновик, затем создаётся событие.
-- [Как смотреть баланс и погоду рядом с графиком](https://101-app.com/help/app/planning/gantt/gantt-panels) — В графике Ганта проекта можно открыть дополнительную панель над событиями: баланс, план-факт или погоду. Эта инструкция относится к веб-версии на компьютере и телефоне.
-- [Как сравнивать план и факт по стоимости и прибыли](https://101-app.com/help/app/planning/gantt/gantt-plan-fact) — Панель «План-факт» в графике Ганта сравнивает денежные показатели по датам. В ней можно выбрать стоимость для заказчика или прибыль. Эта инструкция относится к веб-версии на компьютере и телефоне.
-- [Как поделиться графиком и отключить публичную ссылку](https://101-app.com/help/app/planning/gantt/public-gantt) — Публичная ссылка позволяет открыть график без входа в 101. Перед включением доступа проверьте, что эти данные можно передавать внешнему получателю.
+## Workflows that use this chapter
+
+- [Plan the work: Gantt chart, tasks and procurement](../workflows/05-plan-and-assign.md)
+- [Control money: balances, plan versus actual, profit, Company Fund](../workflows/07-control-money-and-profit.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [6. Recording work, materials and money](../06-operations-and-accounting/README.md) · Next: [8. Tasks and execution](../08-tasks/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

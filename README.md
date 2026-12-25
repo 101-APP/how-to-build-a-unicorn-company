@@ -1,3 +1,10 @@
+---
+title: "How to Build a Unicorn Company: operating manual and 101 ERP guides"
+description: "An open operating manual for a project-based company: 14 chapters, 9 end-to-end workflows and 205 step-by-step guides to running sales, estimates, projects, money and documents in 101."
+keywords: "101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting"
+lang: en
+---
+
 # How to Build a Unicorn Company
 
 An open operating manual for a company: how sales, estimates, projects, people, money, documents and knowledge fit together in one system.
@@ -15,6 +22,24 @@ This is not a promise of a valuation. It is the set of rules a company needs bef
 5. Everyone records what they did and spent — [Recording work, materials and money](06-operations-and-accounting/README.md)
 6. Plan is compared with fact, balances are settled, profit is known — [Finance](09-finance/README.md)
 7. Documents for the customer are generated from the same records — [Documents](10-documents-and-files/README.md)
+
+## Start here
+
+- [Workflows](workflows/README.md): nine numbered algorithms that take one order from the first lead to profit, with the buttons to press at each step.
+- [Interface index](appendix/interface/README.md): 1,086 buttons, tabs, fields and sections of the 101 app, each with its Russian label, what it does and the guide that explains it.
+- Chapters below: a principle, the rules, then every step-by-step guide on the topic.
+
+## Workflows
+
+1. [Set up the company](workflows/01-set-up-the-company.md)
+2. [From lead to deal](workflows/02-lead-to-deal.md)
+3. [Open a project](workflows/03-open-a-project.md)
+4. [Price the work](workflows/04-price-and-estimate.md)
+5. [Plan and assign](workflows/05-plan-and-assign.md)
+6. [Record work and money](workflows/06-record-work-and-money.md)
+7. [Control money and profit](workflows/07-control-money-and-profit.md)
+8. [Documents and closing](workflows/08-documents-and-closing.md)
+9. [AI and integrations](workflows/09-ai-and-integrations.md)
 
 ## Contents
 
@@ -35,7 +60,7 @@ This is not a promise of a valuation. It is the set of rules a company needs bef
 | 13 | [AI assistant](13-ai/README.md) | AI does routine actions by chat or voice; a human checks the result. | 4 |
 | 14 | [Integrations and API](14-integrations/README.md) | The system connects to the tools the team already uses. | 13 |
 
-Appendix: [Subscription and payment](appendix/billing/README.md) · [Troubleshooting](appendix/troubleshooting/README.md)
+Appendix: [Subscription and payment](appendix/billing/README.md) · [Troubleshooting](appendix/troubleshooting/README.md) · [Interface index](appendix/interface/README.md)
 
 ## Cases by industry
 
@@ -65,13 +90,14 @@ A case shows how one kind of business applies the manual, step by step.
 
 ## For AI models and agents
 
-- [`llms.txt`](llms.txt) lists every chapter with a one-line summary.
-- Each chapter is one self-contained `README.md`: principle, rules, then links to step-by-step instructions.
-- Live data access: 101 has a [public API](https://101-app.com/help/app/connections/public-api) and an [MCP server for Claude, Grok and other models](https://101-app.com/help/app/connections/mcp), plus a [ChatGPT plugin](https://101-app.com/help/app/connections/chatgpt-plugin).
+- [`llms.txt`](llms.txt) lists every workflow, chapter and guide with a one-line summary.
+- Every guide is one Markdown file with front matter (`title`, `description`, `keywords`, `section`, `source`, `updated`) and links to the previous and next guide, its chapter and the workflows that use it.
+- Interface labels are written in English with the original Russian label in parentheses on first mention.
+- Live data access: 101 has a [public API](14-integrations/public-api.md) and an [MCP server for Claude, Grok and other models](14-integrations/mcp.md), plus a [ChatGPT plugin](14-integrations/chatgpt-plugin.md).
 
 ## Source
 
-Help center: https://101-app.com/help/app — 205 articles. Chapter texts are in English; linked instructions are currently in Russian.
+Built from the [101 help center](https://101-app.com/help/app): 205 articles. Six guides are the official English articles; 199 are translated from Russian, with screenshots from the Russian interface. Each guide links to its source article and carries the date it was last updated.
 
 ## License
 

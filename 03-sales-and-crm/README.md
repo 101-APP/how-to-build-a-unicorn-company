@@ -1,3 +1,10 @@
+---
+title: "Sales and CRM: how to do it in 101"
+description: "Every lead has an owner, a stage and a measurable next action. 37 step-by-step guides."
+keywords: "101, construction ERP, sales and crm"
+lang: en
+---
+
 # 3. Sales and CRM
 
 > Every lead has an owner, a stage and a measurable next action.
@@ -9,64 +16,63 @@
 - Manager KPI is scored from recorded actions: calls, meetings, tasks, stage changes.
 - Rules are versioned and tied to a settlement period.
 
-## How it is done in practice
+## All guides in this chapter (37)
 
-Step-by-step instructions from the 101 help center (37 articles, in Russian).
+### Deals
 
-**deals**
+- [How to create a deal with a contact and a deal owner](deals/deals.md) — How to create a deal in the web version on a computer and assign the deal owner manually.
+- [How to create and open a sales pipeline](deals/pipelines.md) — In the web version, deals are in the Pipelines section. Inside a pipeline you can work with stage columns or open a table of deals.
+- [How to change a deal's stage](deals/stages.md) — In the web version, you can select a deal's stage in its card. The change must be saved.
+- [Contact details and related meetings](deals/contact-context.md) — A deal card links a request to a contact and a deal owner. Information about the nearest presentation may also be available in it.
 
-- [Как открыть данные контакта и связанные встречи](https://101-app.com/help/app/sales/deals/contact-context) — Карточка сделки связывает обращение с контактом и ответственным. В ней также могут быть доступны сведения о ближайшей презентации.
-- [Как создать сделку с контактом и ответственным](https://101-app.com/help/app/sales/deals/deals) — Эта инструкция описывает создание сделки в веб-версии на компьютере с ручным выбором ответственного.
-- [Как создать и открыть воронку продаж](https://101-app.com/help/app/sales/deals/pipelines) — В веб-версии сделки находятся в разделе «Воронки». Внутри воронки можно работать с колонками этапов или открыть таблицу сделок.
-- [Как изменить этап сделки](https://101-app.com/help/app/sales/deals/stages) — В веб-версии этап сделки можно выбрать в её карточке. Изменение нужно сохранить.
+### KPI actions
 
-**settings**
+- [Call with a customer](settings/kpi/actions/call-with-customer.md) — How to award KPI points for a completed incoming or outgoing call on a deal, set a minimum call duration and not count repeats.
+- [Unanswered call](settings/kpi/actions/call-not-answered.md) — How to count unanswered outgoing calls to customers in KPI: who gets the unanswered call, and how to reward call attempts or penalize them.
+- [Missed incoming call](settings/kpi/actions/missed-incoming-call.md) — How to penalize missed customer calls in KPI: who a missed incoming call is credited to, which calls are included in the calculation and how to check.
+- [Connection failure](settings/kpi/actions/connection-failure.md) — Which calls 101 treats as a connection failure, who gets the Connection failure action in KPI, and how to set up a tiered penalty for frequent failures.
+- [Manager did not pick up](settings/kpi/actions/manager-did-not-pick-up.md) — When Manager did not pick up is counted: a call via the manager's own phone did not start because they did not answer 101. Who gets it and how to score it.
+- [Meeting scheduled](settings/kpi/actions/meeting-scheduled.md) — How to award KPI points when a 101 video meeting is linked to a deal: what counts as scheduling, who gets the points and why a meeting may not count.
+- [Meeting rescheduled](settings/kpi/actions/meeting-rescheduled.md) — How to award KPI points or a penalty when a video meeting on a deal is rescheduled: what counts as a reschedule, who is credited and how to skip repeats.
+- [Meeting held](settings/kpi/actions/meeting-held.md) — How to award KPI points for a completed video meeting on a deal, set a minimum duration in minutes, and understand when 101 counts a meeting as held.
+- [Meeting not held](settings/kpi/actions/meeting-not-held.md) — How to factor canceled, deleted and empty video meetings on a deal into KPI: the four reasons, who the action is credited to and how to choose reasons.
+- [Task created](settings/kpi/actions/task-created.md) — How to award KPI points when a manager sets a task on a deal: which tasks count, who gets the points and why a task may not be counted.
+- [Task linked to a deal](settings/kpi/actions/task-linked-to-deal.md) — How to award KPI points when an existing task is linked to a deal: how this differs from setting a task, who gets the points and how to link a task.
+- [Task unlinked from a deal](settings/kpi/actions/task-unlinked-from-deal.md) — How to factor the unlinking of a task from a deal into KPI: when the action is recorded, who it is credited to and how it differs from task deletion.
+- [Task status changed](settings/kpi/actions/task-status-changed.md) — How to award KPI points for deal tasks that are completed, canceled or returned for rework: choosing a status, who gets the points and an example.
+- [Task assignee changed](settings/kpi/actions/task-assignee-changed.md) — How to factor the handover of deal tasks to another assignee into KPI: who the action is credited to, how to set it up and when it is not counted.
+- [Task deadline moved](settings/kpi/actions/task-deadline-moved.md) — How to factor deadline changes on deal tasks into KPI: what counts as a move, who the action is credited to, a penalty example and common mistakes.
+- [Task overdue](settings/kpi/actions/task-overdue.md) — How to factor overdue deal tasks into KPI: when a task counts as overdue, who the action is credited to and which period it falls into.
+- [Task deleted](settings/kpi/actions/task-deleted.md) — How to factor the deletion of deal tasks into KPI: who the action is credited to, how deletion differs from canceling and unlinking, and an example.
+- [Deal created](settings/kpi/actions/deal-created.md) — How to award KPI points for new deals: who gets Deal created, including deals from forms and the API, with a setup and calculation example.
+- [Deal moved to a stage](settings/kpi/actions/deal-moved-to-stage.md) — How to award KPI points for moving a deal to a chosen stage: target stage, repeat moves, percentage of the deal amount and a calculation example.
+- [Deal assigned to a manager](settings/kpi/actions/deal-assigned-to-manager.md) — How the Deal assigned to a manager KPI action works: points for the new deal owner when the deal owner changes, exceptions and a calculation example.
+- [Deal fields changed](settings/kpi/actions/deal-fields-changed.md) — How to award KPI points for editing deal fields: any field or one field, how text edits are merged, repeats per deal and a calculation example.
+- [Deal deleted](settings/kpi/actions/deal-deleted.md) — How to track deal deletion in manager KPI: who gets Deal deleted, how to set a penalty and what happens to points already awarded.
+- [Deal opened for the first time](settings/kpi/actions/deal-opened-first-time.md) — How the Deal opened for the first time KPI action works: who gets it, why each deal counts once per employee, and a calculation example.
 
-- [Как добавить текстовое поле в настройках сделки](https://101-app.com/help/app/sales/settings/deal-fields) — В веб-версии на компьютере дополнительные поля находятся в редакторе воронки, в карточке «Настройки».
-- [Распределение сделок](https://101-app.com/help/app/sales/settings/distribution) — Как настроить автоматическое распределение сделок в воронке 101: создать правило, задать условия и доли, расставить приоритеты и выбрать ответственного по умолчанию.
+### Performance (KPI)
 
-**settings/kpi**
+- [How KPI works](settings/kpi/how-kpi-works.md) — How to score managers' KPI points for deal actions in 101 CRM: rule versions, settlement period, metrics, who gets the points and initial setup.
+- [Point scales](settings/kpi/kpi-score-scales.md) — How 101 CRM calculates KPI points on the Per action, Tiers and % of amount scales, and how For the whole tier differs from For each in tier, with an example.
+- [Metric conditions](settings/kpi/kpi-metric-conditions.md) — How to count only the right actions in KPI in 101 CRM: conditions on deal owner, fields and source, call and meeting duration. With examples.
 
-- [Как работает KPI](https://101-app.com/help/app/sales/settings/kpi/01a238ce-13e9-733f-add5-770d1a00bf5b) — Как в CRM 101 считать баллы KPI менеджеров за действия в сделках: версии правил, расчётный период, показатели, кому засчитываются баллы и первая настройка.
-- [Шкалы баллов](https://101-app.com/help/app/sales/settings/kpi/01a238d3-f6fb-765a-b6c4-a03afb854a5e) — Как CRM 101 считает баллы KPI по шкалам «За действие», «Ступени» и «% от суммы» и чем «За всю ступень» отличается от «За каждое в ступени» на одном примере.
-- [Условия показателя](https://101-app.com/help/app/sales/settings/kpi/01a238da-a86a-77fc-ade5-6585c60912b3) — Как в CRM 101 засчитывать в KPI только нужные действия: условия по ответственному, полям и источнику сделки, длительности звонка и встречи. Примеры.
+### Setup
 
-**settings/kpi/actions**
+- [How to add a text field in deal settings](settings/deal-fields.md) — In the web version on a computer, custom fields are in the pipeline editor, in the Settings card.
+- [Deal distribution](settings/distribution.md) — How to set up automatic deal distribution in a 101 pipeline: create rules, set conditions and shares, order priorities and pick a default deal owner.
+- [How to open pipeline settings](settings/pipeline-settings.md) — In the web version on a computer, the settings are gathered in the pipeline editor.
+- [How to add a lead source record](settings/sources.md) — In the web version you can create a source record in the pipeline settings. This guide shows how to create an inactive training source of the Forms type on a computer.
 
-- [Разговор с клиентом](https://101-app.com/help/app/sales/settings/kpi/actions/01a23903-9a88-7203-8f8a-bd15c20b0553) — Как начислять баллы KPI за состоявшийся входящий или исходящий звонок по сделке, задать минимальную длительность разговора и не считать повторы.
-- [Недозвон](https://101-app.com/help/app/sales/settings/kpi/actions/01a23917-a4f6-7440-81b7-a6ca3410bbf4) — Как учитывать в KPI исходящие звонки, на которые клиент не ответил: кому засчитывается недозвон, как поощрять попытки дозвониться или штрафовать.
-- [Пропущенный входящий](https://101-app.com/help/app/sales/settings/kpi/actions/01a23932-b0c0-7326-9516-71013bd40fad) — Как штрафовать за пропущенные звонки клиентов в KPI: кому засчитывается пропущенный входящий, какие звонки попадают в расчёт и как проверить.
-- [Сбой связи](https://101-app.com/help/app/sales/settings/kpi/actions/01a23939-69e5-77dc-8b63-7332b346531b) — Какие звонки 101 считает сбоем связи, кому засчитывается действие «Сбой связи» в KPI и как настроить штраф за частые сбои ступенями.
-- [Менеджер не снял трубку](https://101-app.com/help/app/sales/settings/kpi/actions/01a23941-163d-73cc-a7e6-e6efefda6e86) — Когда засчитывается действие «Менеджер не снял трубку»: звонок через свой телефон не начался, потому что сотрудник не ответил 101. Кому и как считать.
-- [Встреча назначена](https://101-app.com/help/app/sales/settings/kpi/actions/01a23947-cae3-7559-b194-21a10e88b972) — Как начислять баллы KPI, когда к сделке привязывают видеовстречу 101: что считается назначением, кому идут баллы и почему встреча может не засчитаться.
-- [Встреча перенесена](https://101-app.com/help/app/sales/settings/kpi/actions/01a2394f-85db-7538-a422-8732684d5389) — Как начислять баллы или штраф KPI, когда у видеовстречи по сделке меняют время: что считается переносом, кому засчитывается и как не считать повторы.
-- [Встреча состоялась](https://101-app.com/help/app/sales/settings/kpi/actions/01a23954-56ae-72de-97b0-ba88c95302c6) — Как начислять баллы KPI за прошедшую видеовстречу по сделке, задать минимальную длительность в минутах и понять, когда 101 считает встречу состоявшейся.
-- [Встреча не состоялась](https://101-app.com/help/app/sales/settings/kpi/actions/01a23958-eb2c-7172-94de-572e054f5268) — Как учитывать в KPI отменённые, удалённые и пустые видеовстречи по сделке: четыре причины, кому засчитывается действие и как выбрать причины.
-- [Задача поставлена](https://101-app.com/help/app/sales/settings/kpi/actions/01a2395d-c7c7-769f-8932-5ed68e15738e) — Как начислять баллы KPI, когда менеджер ставит задачу по сделке: какие задачи считаются, кому идут баллы и почему задача может не засчитаться.
-- [Задача привязана к сделке](https://101-app.com/help/app/sales/settings/kpi/actions/01a23963-1d91-7753-9fb6-8b1942156a3b) — Как начислять баллы KPI, когда существующую задачу привязывают к сделке: чем это отличается от постановки задачи, кому идут баллы и как привязать задачу.
-- [Задача отвязана от сделки](https://101-app.com/help/app/sales/settings/kpi/actions/01a23967-7f7c-719b-9396-e87d9bfe43ad) — Как учитывать в KPI отвязку задачи от сделки: когда действие записывается, кому засчитывается и чем оно отличается от удаления задачи.
-- [Сменился статус задачи](https://101-app.com/help/app/sales/settings/kpi/actions/01a2396c-03b4-7550-8061-37bdb212bf11) — Как начислять баллы KPI за выполненные, отменённые или возвращённые на доработку задачи по сделкам: выбор статуса, кому идут баллы, пример.
-- [Сменился исполнитель задачи](https://101-app.com/help/app/sales/settings/kpi/actions/01a23972-6d3a-72fd-b6d4-371923663534) — Как учитывать в KPI передачу задач по сделкам другому исполнителю: кому засчитывается действие, как его настроить и когда оно не считается.
-- [Срок задачи перенесён](https://101-app.com/help/app/sales/settings/kpi/actions/01a23979-0960-710f-af4f-3647265f1a36) — Как учитывать в KPI перенос срока задач по сделкам: что считается переносом, кому засчитывается действие, пример штрафа и частые ошибки.
-- [Задача просрочена](https://101-app.com/help/app/sales/settings/kpi/actions/01a23980-7c8f-71fb-8bba-b2352323b51d) — Как учитывать в KPI просроченные задачи по сделкам: когда задача считается просроченной, кому засчитывается действие и в какой период оно попадает.
-- [Задача удалена](https://101-app.com/help/app/sales/settings/kpi/actions/01a23986-c2dd-76d8-a9ff-bec383e0a5bd) — Как учитывать в KPI удаление задач по сделкам: кому засчитывается действие, чем удаление отличается от отмены и отвязки, пример расчёта.
-- [Сделка создана](https://101-app.com/help/app/sales/settings/kpi/actions/01a2398d-2116-73c2-81bb-b97040a94d79) — Как начислять баллы KPI за новые сделки: кому засчитывается «Сделка создана», в том числе сделки с форм и по API, пример настройки и расчёта.
-- [Сделка переведена на этап](https://101-app.com/help/app/sales/settings/kpi/actions/01a23993-85e6-7382-8d9e-e1399ef49bc5) — Как начислять баллы KPI за перевод сделки на нужный этап: целевой этап, повторные переводы, процент от суммы сделки и пример расчёта.
-- [Сделка назначена менеджеру](https://101-app.com/help/app/sales/settings/kpi/actions/01a2399a-8290-740c-a0e7-479a0a12547e) — Как работает действие KPI «Сделка назначена менеджеру»: баллы новому ответственному при смене ответственного в сделке, исключения и пример расчёта.
-- [Изменены поля сделки](https://101-app.com/help/app/sales/settings/kpi/actions/01a23bad-2b32-7435-8b0d-6994558a4439) — Как начислять баллы KPI за правку полей сделки: любое или одно поле, как склеиваются правки текста, повторы по сделке и пример расчёта.
-- [Сделка удалена](https://101-app.com/help/app/sales/settings/kpi/actions/01a23bb6-e363-76c1-bf5a-802f631447aa) — Как учитывать удаление сделок в KPI менеджеров: кому засчитывается «Сделка удалена», как задать штраф и что происходит с уже начисленными баллами.
-- [Сделка открыта впервые](https://101-app.com/help/app/sales/settings/kpi/actions/01a23bbc-8976-73bf-b4f5-dd4c127a9750) — Как работает действие KPI «Сделка открыта впервые»: кому засчитывается, почему каждая сделка считается одному сотруднику один раз, пример расчёта.
+### Lead sources
 
-**settings**
+- [Website forms](sources/website-forms.md) — How to create a website form in the 101 CRM, set up fields, step conditions and time booking, embed it, and check the lead in your pipeline.
+- [Webhook](sources/webhook.md) — How to connect the Webhook source in 101 CRM: when to choose it, how to paste the URL into a service, map fields, set up rules and check the log.
+- [API](sources/api-source.md) — How to connect the API source in 101 CRM: get the URL and key, send a deal with a request, avoid duplicates and handle responses and errors. With use cases.
 
-- [Как открыть настройки воронки](https://101-app.com/help/app/sales/settings/pipeline-settings) — В веб-версии на компьютере настройки собраны в редакторе воронки.
-- [Как добавить запись источника обращений](https://101-app.com/help/app/sales/settings/sources) — В веб-версии можно создать запись источника в настройках воронки. Эта инструкция описывает создание неактивного учебного источника типа «Формы» на компьютере.
+## Workflows that use this chapter
 
-**sources**
-
-- [Формы для сайта](https://101-app.com/help/app/sales/sources/01a217a4-1a4a-7229-b722-223379f4c660) — Как создать форму для сайта в CRM 101, настроить поля, переходы и запись на время, встроить форму и проверить заявку в воронке.
-- [Вебхук](https://101-app.com/help/app/sales/sources/01a22cd1-50a1-7684-a37e-17c6aff20eac) — Как подключить источник «Вебхук» в CRM 101: когда его выбирать вместо API и формы, как вставить адрес в сервис, сопоставить поля, настроить правила и проверить журнал.
-- [API](https://101-app.com/help/app/sales/sources/01a233e6-1e82-7139-84dc-2a6be77cae15) — Как подключить источник «API» в CRM 101: получить адрес и ключ, отправить сделку запросом, избежать дублей и разобрать ответы и ошибки. С примерами применения.
+- [From lead to deal: CRM pipeline, sources, distribution and KPI](../workflows/02-lead-to-deal.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [2. Team, roles and access](../02-team-and-access/README.md) · Next: [4. Projects and cost structure](../04-projects/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

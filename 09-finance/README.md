@@ -1,3 +1,10 @@
+---
+title: "Balances, profit and the company fund: how to do it in 101"
+description: "Know who owes whom, and what each project earned, at any moment. 13 step-by-step guides."
+keywords: "101, construction ERP, balances, profit and the company fund"
+lang: en
+---
+
 # 9. Balances, profit and the company fund
 
 > Know who owes whom, and what each project earned, at any moment.
@@ -10,31 +17,34 @@
 - Internal company income and expenses (rent, tools) live in a separate company fund.
 - Extra costs, discounts and non-payment are recorded as what they are.
 
-## How it is done in practice
+## All guides in this chapter (13)
 
-Step-by-step instructions from the 101 help center (13 articles, in Russian).
+### Balances
 
-**balances**
+- [Why balances differ](balances/balance-differences.md) — The project balance and the accountable balance can differ by design, not by error. Don't add a transfer just to make the figures match: find the actual money movement first.
+- [Own vs. accountable money](balances/personal-accountable.md) — The own balance covers earned amounts and settlements with you. The accountable balance covers money you are responsible for spending. Check both separately if your card splits them.
+- [Project balance and chart](balances/project-balance.md) — The project balance shows the difference between income and recorded expenses. It is not equal to the amount of money held by a particular member.
+- [Checks before settlements](balances/settlements.md) — Before a settlement, work out the debt separately for each member and project. Handing accountable funds to an accountant or foreman and offsetting between members are different cases.
+- [Your and counterparty balances](balances/contact-balances.md) — Your balances in the web version: "My profile" → "My balances". Another counterparty's balances: "My counterparties" → their card → "Balances". Every KPI explained, with examples.
+- [Relations between members and events](balances/relations.md) — Relations help you examine the parties to settlements and the related events. To interpret an amount, take the selected project and filter into account.
 
-- [Почему баланс проекта и балансы участников различаются](https://101-app.com/help/app/finance/balances/balance-differences) — Баланс проекта и подотчётный баланс могут различаться по смыслу, а не из-за ошибки. Не добавляйте перевод только для совпадения цифр: сначала найдите соответствующее фактическое движение денег.
-- [Как посмотреть свои балансы и балансы контрагента по всем проектам](https://101-app.com/help/app/finance/balances/contact-balances) — Свои балансы в веб-версии: «Мой профиль» → «Мои балансы». Балансы другого контрагента: «Мои контрагенты» → его карточка → «Балансы». Значение каждого KPI и примеры расчёта.
-- [Чем отличаются собственные и подотчётные деньги](https://101-app.com/help/app/finance/balances/personal-accountable) — Собственный баланс относится к заработанным суммам и расчётам с вами. Подотчётный — к деньгам, за расходование которых вы отвечаете. Если в вашей карточке есть такое разделение, проверяйте оба показателя отдельно.
-- [Как устроен баланс проекта и график поступлений и расходов](https://101-app.com/help/app/finance/balances/project-balance) — Баланс проекта показывает разницу между поступлениями и учтёнными расходами. Он не равен сумме денег у конкретного участника.
-- [Как читать связи между участниками и событиями](https://101-app.com/help/app/finance/balances/relations) — Связи помогают рассмотреть участников расчётов и связанные события. Для интерпретации суммы учитывайте выбранный проект и фильтр.
-- [Что проверить перед взаиморасчётами между проектами и Фондом](https://101-app.com/help/app/finance/balances/settlements) — Перед взаиморасчётом разберите задолженность отдельно по каждому участнику и проекту. Передача подотчётных средств бухгалтеру или прорабу и взаимозачёт между участниками — разные ситуации.
+### Profit
 
-**company-fund**
+- [Discount, markup and profit](profit/profit-markup.md) — How to add a discount or markup to report items, how the percentage next to a crossed-out amount is calculated, and where to check permission to change price list prices.
+- [Profit and markup shares](profit/shares.md) — Shares are set up separately for each expense category of a project. Accruing a share does not move money: record a payout with a transfer. Setting changes don't recalculate old events.
 
-- [Как анализировать расходы и прибыль компании и выгружать данные](https://101-app.com/help/app/finance/company-fund/analytics) — Для проверки расходов и прибыли выберите компанию, затем сопоставьте показатели за один период. Выгрузку событий проверяйте отдельно: она может охватывать больше данных, чем выбранный интервал графика.
-- [Как вести внутренние доходы и расходы компании](https://101-app.com/help/app/finance/company-fund/fund) — Фонд компании используется для учёта внутренних расходов, например аренды офиса и покупки инструмента. Проверьте доступность раздела по своему тарифу и правам.
-- [Как смотреть балансы Фонда и прибыль от проектов](https://101-app.com/help/app/finance/company-fund/fund-balance) — Баланс Фонда и прибыль, выделенная из проектов, показывают разные этапы учёта. Начисление компании не означает, что деньги уже переданы ответственному за Фонд.
-- [Что проверить при дополнительных расходах, скидке или неоплате](https://101-app.com/help/app/finance/losses) — Расходы на исправление работы, скидка заказчику и неоплаченная задолженность возникают по разным причинам. Сначала установите, что произошло, и найдите связанные записи. Этот обзор поможет выбрать нужную инструкцию для проверки отчёта, цены или расчётов с участниками.
+### Company Fund
 
-**profit**
+- [Expense and profit analytics](company-fund/analytics.md) — To check expenses and profit, select a company and compare indicators for one period. Verify the event export separately: it may cover more data than the chart interval.
+- [Fund balances and project profit](company-fund/fund-balance.md) — The Fund balance and the profit allocated from projects show different stages of accounting. An accrual to the company does not mean the money has reached the person in charge of the Fund.
+- [Internal income and expenses](company-fund/fund.md) — The Company Fund records internal expenses such as office rent and tool purchases. Check that the section is available under your plan and permissions.
 
-- [Скидка, наценка и прибыль](https://101-app.com/help/app/finance/profit/profit-markup) — Как добавить скидку или наценку к позициям отчёта, как рассчитывается процент рядом с зачёркнутой суммой и где проверить разрешение на изменение прайсовых цен.
-- [Как распределять прибыль и наценку по статьям расходов](https://101-app.com/help/app/finance/profit/shares) — Доли настраиваются отдельно для каждой статьи расходов проекта. Начисление доли не означает передачу денег: выплату отражают переводом. Изменение настройки не следует считать автоматическим перерасчётом всех старых событий.
-- [Как записать оплату налога и подготовить данные по кредиту](https://101-app.com/help/app/finance/taxes-loans) — В Фонде компании можно отражать внутренние расходы обычными отчётами и переводами. Учёт налоговых обязательств и кредита требует согласованного порядка; отдельный налоговый расчёт или кредитный график этими событиями не создаётся.
+- [Extra costs, discounts, non-payment](losses.md) — Rework costs, a customer discount, and unpaid debt arise for different reasons. First establish what happened and find the related records, then choose the right instruction.
+- [Tax payments and loan data](taxes-loans.md) — The Company Fund records internal expenses with reports and transfers. Taxes and loans need an agreed procedure: these events create no tax calculation or loan schedule.
+
+## Workflows that use this chapter
+
+- [Control money: balances, plan versus actual, profit, Company Fund](../workflows/07-control-money-and-profit.md)
 
 ---
-[Back to contents](../README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+Previous: [8. Tasks and execution](../08-tasks/README.md) · Next: [10. Documents, files and photo evidence](../10-documents-and-files/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

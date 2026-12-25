@@ -1,11 +1,21 @@
+---
+title: "Subscription and payment: how to do it in 101"
+description: "Plans, payment by card or invoice, renewal, AI token packs and digital products in 101. 5 step-by-step guides."
+keywords: "101, construction ERP, subscription and payment"
+lang: en
+---
+
 # Subscription and payment
 
-Product-specific reference for the 101 app (5 articles, in Russian).
-- [Как пополнить запас ИИ-токенов](https://101-app.com/help/app/billing/ai-packs) — В разделе «AI-токены» можно посмотреть баланс и доступные пачки для покупки. Размер пачки, цена и итоговое количество отображаются перед оплатой.
-- [Как оплатить подписку картой или по счёту](https://101-app.com/help/app/billing/pay) — Формирование счёта не означает, что он оплачен или подписка активирована. Переключатель способов оплаты показывается не во всех состояниях подписки и зависит от юрисдикции аккаунта. Если «По счёту» отсутствует, уточните доступный вариант у поддержки.
-- [Как проверить свой тариф и доступные возможности](https://101-app.com/help/app/billing/plans) — Условия подписки и права в компании проверяются отдельно: покупка тарифа не добавляет человека в чужую компанию или проект. Для способа оплаты используйте статью об оплате подписки; для прекращения продления — статью об отмене.
-- [Как купить и скачать цифровой продукт 101](https://101-app.com/help/app/billing/products) — Цифровые продукты находятся в разделе «Продукты и решения». Перед покупкой проверьте название, описание и условия выбранного материала.
-- [Как управлять продлением и отменить автоплатёж](https://101-app.com/help/app/billing/renewal) — Проверяйте состояние подписки в том аккаунте, для которого она оформлена. Дата окончания и условия продления должны соответствовать вашей текущей подписке.
+Plans, payment by card or invoice, renewal, AI token packs and digital products in 101.
+
+## All guides in this chapter (5)
+
+- [How to top up your AI tokens](ai-packs.md) — In the AI tokens section you can view your balance and the packs available for purchase. Pack size, price and total amount are shown before payment.
+- [How to check your plan and available features](plans.md) — Subscription terms and company permissions are checked separately: buying a plan does not add a person to someone else's company or project.
+- [How to pay for a subscription by card or invoice](pay.md) — Generating an invoice does not mean it is paid or the subscription activated. Payment method options depend on subscription state and account jurisdiction.
+- [How to buy and download a 101 digital product](products.md) — Digital products are in the Products and solutions section. Before buying, check the name, description and terms of the selected material.
+- [How to manage renewal and cancel automatic payment](renewal.md) — Check the subscription status in the account it was purchased for. The expiry date and renewal terms should match your current subscription.
 
 ---
-[Back to contents](../../README.md)
+Previous: [14. Integrations and API](../../14-integrations/README.md) · Next: [Troubleshooting: when something does not work](../troubleshooting/README.md) · [Contents](../../README.md) · [Workflows](../../workflows/README.md) · [Interface index](../interface/README.md) · [Cases](../../cases/README.md) · [Get 101](../../GET-101.md)
