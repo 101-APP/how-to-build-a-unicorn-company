@@ -323,3 +323,7 @@ If the value in a phone field does not look like a phone number, the entry gets 
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/sources/01a22cd1-50a1-7684-a37e-17c6aff20eac). Updated 2026-12-02. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

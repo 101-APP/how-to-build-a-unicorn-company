@@ -55,3 +55,7 @@ Basic plastering is priming plus one coat: 60 + 260 = 320 ₽ per square meter. 
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/price-lists/different-master-prices). Updated 2026-12-25. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

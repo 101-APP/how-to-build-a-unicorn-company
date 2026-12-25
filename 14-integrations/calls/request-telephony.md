@@ -77,3 +77,7 @@ If you see a balance and a list of numbers instead of the form, telephony is alr
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/connections/calls/01a27b32-918e-7369-b4e7-df8f2071c8df). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

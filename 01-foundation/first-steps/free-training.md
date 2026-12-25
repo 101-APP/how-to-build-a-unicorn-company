@@ -116,3 +116,7 @@ To get started, choose a convenient time in the training calendar and wait for c
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/start/first-steps/01a17f0f-fbda-727f-95fb-613c7218d7a0). Updated 2026-10-28. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

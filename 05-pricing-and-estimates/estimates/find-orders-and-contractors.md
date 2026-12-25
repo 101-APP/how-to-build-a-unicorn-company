@@ -92,3 +92,7 @@ See [how to create an estimate and split work into stages](create-estimate.md).
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/estimates/01a18ede-de33-77b6-a055-8f35ef6721b8). Updated 2026-11-07. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -66,3 +66,7 @@ Check that the task has a date, the interval is positive and you have permission
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/tasks/recurrence). Updated 2026-10-16. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

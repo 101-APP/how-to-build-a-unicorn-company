@@ -91,3 +91,7 @@ Alex Goodman linked 7 existing tasks: 4 to one deal and 3 to three others. Witho
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23963-1d91-7753-9fb6-8b1942156a3b). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

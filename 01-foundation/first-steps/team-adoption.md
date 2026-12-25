@@ -92,3 +92,7 @@ For regular viewing, see separately [how to show project data to a customer in 1
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/start/first-steps/team-adoption). Updated 2026-11-18. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -84,3 +84,7 @@ A training example; names and numbers are fictional. The **Deal deleted** metric
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23bb6-e363-76c1-bf5a-802f631447aa). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

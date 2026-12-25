@@ -88,3 +88,7 @@ In the deal history, such a call is recorded as **Missed incoming call**.
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23932-b0c0-7326-9516-71013bd40fad). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

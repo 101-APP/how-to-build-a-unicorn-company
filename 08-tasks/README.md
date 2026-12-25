@@ -3,6 +3,7 @@ title: "Tasks and execution: how to do it in 101"
 description: "A task has one assignee, a deadline, a source and an accepted result. 13 step-by-step guides."
 keywords: "101, construction ERP, tasks and execution"
 lang: en
+permalink: /08-tasks/
 ---
 
 # 8. Tasks and execution
@@ -39,3 +40,7 @@ lang: en
 
 ---
 Previous: [7. Schedule and plan versus fact](../07-planning/README.md) · Next: [9. Balances, profit and the company fund](../09-finance/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

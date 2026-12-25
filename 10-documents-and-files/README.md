@@ -3,6 +3,7 @@ title: "Documents, files and photo evidence: how to do it in 101"
 description: "Documents are generated from the records, never typed by hand. 11 step-by-step guides."
 keywords: "101, construction ERP, documents, files and photo evidence"
 lang: en
+permalink: /10-documents-and-files/
 ---
 
 # 10. Documents, files and photo evidence
@@ -41,3 +42,7 @@ lang: en
 
 ---
 Previous: [9. Balances, profit and the company fund](../09-finance/README.md) · Next: [11. Communication and meetings](../11-communication/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

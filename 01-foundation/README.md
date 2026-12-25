@@ -3,6 +3,7 @@ title: "Foundation: one workspace for the whole company: how to do it in 101"
 description: "A company starts scaling the day its work stops living in private chats and spreadsheets. 17 step-by-step guides."
 keywords: "101, construction ERP, foundation: one workspace for the whole company"
 lang: en
+permalink: /01-foundation/
 ---
 
 # 1. Foundation: one workspace for the whole company
@@ -47,3 +48,7 @@ lang: en
 
 ---
 Next: [2. Team, roles and access](../02-team-and-access/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

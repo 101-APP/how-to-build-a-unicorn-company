@@ -302,3 +302,7 @@ The key is checked before the data: with a wrong key the server always responds 
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/sources/01a233e6-1e82-7139-84dc-2a6be77cae15). Updated 2026-12-02. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

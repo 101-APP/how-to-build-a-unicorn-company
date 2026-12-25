@@ -99,3 +99,7 @@ In the deal history, such a call is recorded as **Call did not take place** (З�
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23939-69e5-77dc-8b63-7332b346531b). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

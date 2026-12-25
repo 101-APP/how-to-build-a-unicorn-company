@@ -3,6 +3,7 @@ title: "Troubleshooting: when something does not work: how to do it in 101"
 description: "What to check when sign-in, access, imports, receipts, documents or devices misbehave in 101, and how to contact support. 10 step-by-step guides."
 keywords: "101, construction ERP, troubleshooting: when something does not work"
 lang: en
+permalink: /appendix/troubleshooting/
 ---
 
 # Troubleshooting: when something does not work
@@ -32,3 +33,7 @@ What to check when sign-in, access, imports, receipts, documents or devices misb
 
 ---
 Previous: [Subscription and payment](../billing/README.md) · [Contents](../../README.md) · [Workflows](../../workflows/README.md) · [Interface index](../interface/README.md) · [Cases](../../cases/README.md) · [Get 101](../../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -59,3 +59,7 @@ This window sets the permission to edit a specific price list. The list of membe
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/price-lists/permissions). Updated 2026-09-12. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

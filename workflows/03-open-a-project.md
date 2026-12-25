@@ -39,3 +39,7 @@ A project that links people, cost structure and prices, ready for estimates and 
 
 ---
 Buttons are named as in the linked guides, where each label is also given in the original Russian. Full list: [Interface index](../appendix/interface/README.md).
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

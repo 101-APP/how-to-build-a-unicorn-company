@@ -3,6 +3,7 @@ title: "Schedule and plan versus fact: how to do it in 101"
 description: "A plan is useful only if it is compared with fact, in time and in money. 7 step-by-step guides."
 keywords: "101, construction ERP, schedule and plan versus fact"
 lang: en
+permalink: /07-planning/
 ---
 
 # 7. Schedule and plan versus fact
@@ -35,3 +36,7 @@ lang: en
 
 ---
 Previous: [6. Recording work, materials and money](../06-operations-and-accounting/README.md) · Next: [8. Tasks and execution](../08-tasks/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

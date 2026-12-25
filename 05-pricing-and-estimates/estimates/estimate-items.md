@@ -78,3 +78,7 @@ If the item sources are not visible in a phone browser, use a computer. Also che
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/estimates/estimate-items). Updated 2026-11-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

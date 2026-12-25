@@ -71,3 +71,7 @@ Check both the shape of the icon and the label on the card. The two green states
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/event-management/statuses). Updated 2026-11-11. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

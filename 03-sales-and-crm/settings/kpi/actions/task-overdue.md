@@ -90,3 +90,7 @@ Overdue deal tasks are visible in the deal history as a **Task overdue** record.
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23980-7c8f-71fb-8bba-b2352323b51d). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

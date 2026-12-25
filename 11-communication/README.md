@@ -3,6 +3,7 @@ title: "Communication and meetings: how to do it in 101"
 description: "Conversation stays next to the work it is about. 10 step-by-step guides."
 keywords: "101, construction ERP, communication and meetings"
 lang: en
+permalink: /11-communication/
 ---
 
 # 11. Communication and meetings
@@ -39,3 +40,7 @@ lang: en
 
 ---
 Previous: [10. Documents, files and photo evidence](../10-documents-and-files/README.md) · Next: [12. Knowledge base](../12-knowledge-base/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

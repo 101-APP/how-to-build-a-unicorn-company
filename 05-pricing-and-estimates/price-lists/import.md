@@ -37,3 +37,7 @@ If the file does not upload, compare it with the template and check the error me
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/price-lists/import). Updated 2026-09-12. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

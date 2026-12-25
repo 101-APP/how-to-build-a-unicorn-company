@@ -3,6 +3,7 @@ title: "Price lists, templates and estimates: how to do it in 101"
 description: "Price the work before doing it, from a single source of prices. 21 step-by-step guides."
 keywords: "101, construction ERP, price lists, templates and estimates"
 lang: en
+permalink: /05-pricing-and-estimates/
 ---
 
 # 5. Price lists, templates and estimates
@@ -56,3 +57,7 @@ lang: en
 
 ---
 Previous: [4. Projects and cost structure](../04-projects/README.md) · Next: [6. Recording work, materials and money](../06-operations-and-accounting/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

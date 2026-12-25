@@ -3,6 +3,7 @@ title: "Knowledge base: how to do it in 101"
 description: "What the company knows is written down and has an access level. 5 step-by-step guides."
 keywords: "101, construction ERP, knowledge base"
 lang: en
+permalink: /12-knowledge-base/
 ---
 
 # 12. Knowledge base
@@ -29,3 +30,7 @@ lang: en
 
 ---
 Previous: [11. Communication and meetings](../11-communication/README.md) · Next: [13. AI assistant](../13-ai/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

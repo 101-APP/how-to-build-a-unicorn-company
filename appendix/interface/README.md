@@ -3,6 +3,7 @@ title: "101 interface index: what every button, tab and section does"
 description: "Alphabetical index of buttons, menu items, tabs, fields and sections in the 101 app, with the original Russian label, what each one does and the guide that explains it."
 keywords: "101, construction ERP, interface, buttons, menu, where to find, Russian interface labels"
 lang: en
+permalink: /appendix/interface/
 ---
 
 # 101 interface index: what every button, tab and section does
@@ -1232,3 +1233,7 @@ Chapter: [Troubleshooting: when something does not work](../troubleshooting/READ
 
 ---
 [Contents](../../README.md) · [Workflows](../../workflows/README.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

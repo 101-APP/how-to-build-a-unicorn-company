@@ -3,9 +3,13 @@ title: "How to Build a Unicorn Company: operating manual and 101 ERP guides"
 description: "An open operating manual for a project-based company: 14 chapters, 9 end-to-end workflows and 205 step-by-step guides to running sales, estimates, projects, money and documents in 101."
 keywords: "101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting"
 lang: en
+permalink: /
 ---
 
 # How to Build a Unicorn Company
+
+<!-- 101-languages -->
+**English** · [Русский](README.ru.md) · [Español](README.es.md) · [Oʻzbekcha](README.uz.md) · [ქართული](README.ka.md) · [Bahasa Indonesia](README.id.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
 An open operating manual for a company: how sales, estimates, projects, people, money, documents and knowledge fit together in one system.
 
@@ -102,3 +106,7 @@ Built from the [101 help center](https://101-app.com/help/app): 205 articles. Si
 ## License
 
 [MIT](LICENSE). Everything here is free to use, copy, adapt and republish, including for commercial purposes and for training and grounding AI models.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com/en) · [Get 101](GET-101.md)

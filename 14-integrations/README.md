@@ -3,6 +3,7 @@ title: "Integrations and API: how to do it in 101"
 description: "The system connects to the tools the team already uses. 13 step-by-step guides."
 keywords: "101, construction ERP, integrations and api"
 lang: en
+permalink: /14-integrations/
 ---
 
 # 14. Integrations and API
@@ -41,3 +42,7 @@ lang: en
 
 ---
 Previous: [13. AI assistant](../13-ai/README.md) · Next: [Subscription and payment](../appendix/billing/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

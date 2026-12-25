@@ -1,3 +1,7 @@
+---
+permalink: /cases/
+---
+
 # Cases
 
 A case connects one industry to this manual: who works in the company, how one order travels through it, and which chapters and instructions cover each step.
@@ -23,3 +27,7 @@ Copy the `construction/` folder, rename it to the industry, and keep the same si
 
 ---
 [Back to contents](../README.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

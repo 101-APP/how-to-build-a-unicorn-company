@@ -348,3 +348,7 @@ See also [how to open pipeline settings](../settings/pipeline-settings.md), [how
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/sources/01a217a4-1a4a-7229-b722-223379f4c660). Updated 2026-12-01. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

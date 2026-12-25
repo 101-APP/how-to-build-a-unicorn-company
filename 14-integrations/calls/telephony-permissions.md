@@ -82,3 +82,7 @@ If you have been asked to change permissions but you are not a manager or the cr
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/connections/calls/01a27b3b-5466-73cd-9bef-c045af47094e). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

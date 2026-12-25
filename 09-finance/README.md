@@ -3,6 +3,7 @@ title: "Balances, profit and the company fund: how to do it in 101"
 description: "Know who owes whom, and what each project earned, at any moment. 13 step-by-step guides."
 keywords: "101, construction ERP, balances, profit and the company fund"
 lang: en
+permalink: /09-finance/
 ---
 
 # 9. Balances, profit and the company fund
@@ -48,3 +49,7 @@ lang: en
 
 ---
 Previous: [8. Tasks and execution](../08-tasks/README.md) · Next: [10. Documents, files and photo evidence](../10-documents-and-files/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

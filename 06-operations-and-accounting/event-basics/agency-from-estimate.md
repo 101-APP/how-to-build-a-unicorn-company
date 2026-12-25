@@ -125,3 +125,7 @@ Agree in advance which expenses you deduct and what you consider profit. In this
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/event-basics/agency-from-estimate). Updated 2026-09-30. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -33,3 +33,7 @@ Do not choose an arbitrary counterparty and do not create an income only to redu
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/special-cases/refund). Updated 2026-09-12. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

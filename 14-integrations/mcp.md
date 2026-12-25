@@ -295,3 +295,7 @@ In 101, open “Products and solutions” and click “Connect” on the “101 
 
 ---
 Official English article in the [101 help center](https://101-app.com/en/help/app/connections/mcp). Updated 2026-12-25.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

@@ -3,6 +3,7 @@ title: "Subscription and payment: how to do it in 101"
 description: "Plans, payment by card or invoice, renewal, AI token packs and digital products in 101. 5 step-by-step guides."
 keywords: "101, construction ERP, subscription and payment"
 lang: en
+permalink: /appendix/billing/
 ---
 
 # Subscription and payment
@@ -19,3 +20,7 @@ Plans, payment by card or invoice, renewal, AI token packs and digital products 
 
 ---
 Previous: [14. Integrations and API](../../14-integrations/README.md) · Next: [Troubleshooting: when something does not work](../troubleshooting/README.md) · [Contents](../../README.md) · [Workflows](../../workflows/README.md) · [Interface index](../interface/README.md) · [Cases](../../cases/README.md) · [Get 101](../../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

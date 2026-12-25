@@ -68,3 +68,7 @@ Accept the invitation to the company; you do not need to create your own workspa
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/start/first-steps/create-company). Updated 2026-10-29. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

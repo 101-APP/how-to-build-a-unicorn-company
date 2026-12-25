@@ -82,3 +82,7 @@ See also [how to schedule a video meeting](meetings.md) and [how to set up devic
 
 ---
 Official English article in the [101 help center](https://101-app.com/en/help/app/communication/meetings/recordings). Updated 2026-11-14.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

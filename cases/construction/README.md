@@ -1,3 +1,7 @@
+---
+permalink: /cases/construction/
+---
+
 # Case: construction and renovation company
 
 > One system from the customer's first call to profit per site: leads, estimates, crews, materials, schedule, money and documents.
@@ -88,3 +92,7 @@ Need help: [free training](https://101-app.com/help/app/start/first-steps/01a17f
 
 ---
 [All cases](../README.md) · [Back to contents](../../README.md) · [Get 101](../../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -268,3 +268,7 @@ Page parameters, result size, sorting, and filters may differ between methods. U
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/connections/public-api). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

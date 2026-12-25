@@ -3,6 +3,7 @@ title: "Projects and cost structure: how to do it in 101"
 description: "The project is the unit of profit: everything is attached to it. 9 step-by-step guides."
 keywords: "101, construction ERP, projects and cost structure"
 lang: en
+permalink: /04-projects/
 ---
 
 # 4. Projects and cost structure
@@ -40,3 +41,7 @@ lang: en
 
 ---
 Previous: [3. Sales and CRM](../03-sales-and-crm/README.md) · Next: [5. Price lists, templates and estimates](../05-pricing-and-estimates/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

@@ -53,3 +53,7 @@ If the problem persists, [contact 101 support](../support/support.md). State you
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/troubleshooting/access/01a150d6-6d57-730b-8f64-90597f2c0ef6). Updated 2026-10-19. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../GET-101.md)

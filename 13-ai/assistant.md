@@ -171,3 +171,7 @@ Prefer talking? See [how to start a voice conversation with the assistant](voice
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/integrations/assistant). Updated 2026-12-25. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

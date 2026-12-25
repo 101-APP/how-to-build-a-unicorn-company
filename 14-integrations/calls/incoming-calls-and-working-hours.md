@@ -92,3 +92,7 @@ If the name is not even among the candidates, check that the person has [joined 
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/connections/calls/01a27b3d-736e-7226-ad0d-da78d767bc5b). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

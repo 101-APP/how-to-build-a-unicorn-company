@@ -3,6 +3,7 @@ title: "Team, roles and access: how to do it in 101"
 description: "Access is designed, not granted by default. 10 step-by-step guides."
 keywords: "101, construction ERP, team, roles and access"
 lang: en
+permalink: /02-team-and-access/
 ---
 
 # 2. Team, roles and access
@@ -45,3 +46,7 @@ lang: en
 
 ---
 Previous: [1. Foundation: one workspace for the whole company](../01-foundation/README.md) · Next: [3. Sales and CRM](../03-sales-and-crm/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

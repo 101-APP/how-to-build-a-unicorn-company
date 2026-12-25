@@ -98,3 +98,7 @@ See also [how to join a video meeting using a link](meeting-invite.md).
 
 ---
 Official English article in the [101 help center](https://101-app.com/en/help/app/communication/meetings/meeting-controls). Updated 2026-11-14.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

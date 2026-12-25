@@ -47,3 +47,7 @@ To compare schedules, look at the dates of the events themselves on the [Gantt c
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/planning/gantt/gantt-plan-fact). Updated 2026-09-12. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

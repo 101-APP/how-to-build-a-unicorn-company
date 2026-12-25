@@ -40,3 +40,7 @@ Each stage of the project has an estimate with a cost price and a customer price
 
 ---
 Buttons are named as in the linked guides, where each label is also given in the original Russian. Full list: [Interface index](../appendix/interface/README.md).
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

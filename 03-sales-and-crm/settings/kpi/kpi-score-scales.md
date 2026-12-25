@@ -257,3 +257,7 @@ Other articles of this section are in the "[Performance (KPI)](../../README.md)"
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/01a238d3-f6fb-765a-b6c4-a03afb854a5e). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../GET-101.md)

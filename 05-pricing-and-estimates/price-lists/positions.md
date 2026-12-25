@@ -123,3 +123,7 @@ If a record does not appear, check the company, price list, category, showing of
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/price-lists/positions). Updated 2026-11-24. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

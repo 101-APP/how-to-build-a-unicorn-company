@@ -62,3 +62,7 @@ Signing out and back in helps only when the correct account is selected. Switchi
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/team/company/switch). Updated 2026-09-22. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

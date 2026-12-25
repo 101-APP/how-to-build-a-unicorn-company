@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}"{% if page.lang == 'ar' %} dir="rtl"{% endif %}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% if page.keywords %}<meta name="keywords" content="{{ page.keywords | escape }}">{% endif %}
+{% assign root_readmes = "README.md,README.ru.md,README.es.md,README.uz.md,README.ka.md,README.id.md,README.hi.md,README.ar.md" | split: "," %}
+{% if root_readmes contains page.path %}
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+{% assign alt_langs = "ru,es,uz,ka,id,hi,ar" | split: "," %}{% for l in alt_langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ '/' | append: l | append: '/' | absolute_url }}">
+{% endfor %}{% endif %}
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <a class="brand" href="{{ '/' | relative_url }}">How to Build a Unicorn Company</a>
+  <nav>
+    <a href="{{ '/workflows/' | relative_url }}">Workflows</a>
+    <a href="{{ '/appendix/interface/' | relative_url }}">Interface index</a>
+    <a href="{{ '/cases/' | relative_url }}">Cases</a>
+    <a href="https://github.com/101-APP/how-to-build-a-unicorn-company">GitHub</a>
+    <a href="https://101-app.com">101-app.com</a>
+  </nav>
+</header>
+<main>
+{% unless content contains '<h1' %}<h1>{{ page.title }}</h1>{% endunless %}
+{{ content }}
+</main>
+</body>
+</html>

@@ -201,3 +201,7 @@ To check the in-turn or by-shares distribution, create a series of matching trai
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/distribution). Updated 2026-11-30. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

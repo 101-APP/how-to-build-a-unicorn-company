@@ -80,3 +80,7 @@ Disconnecting a number in 101 keeps it in Exolve. To stop the monthly fee from a
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/connections/calls/01a27b38-a662-705a-a1e3-b2a5e5620379). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

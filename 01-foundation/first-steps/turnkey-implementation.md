@@ -91,3 +91,7 @@ Yes. Take the [free training](free-training.md) with an expert or learn 101 toge
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/start/first-steps/01a25005-8c0c-70df-8236-6ed59d3852cd). Updated 2026-12-15. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

@@ -91,3 +91,7 @@ Alex Goodman deleted 2 tasks on deals and canceled 3. The action is counted only
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23986-c2dd-76d8-a9ff-bec383e0a5bd). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

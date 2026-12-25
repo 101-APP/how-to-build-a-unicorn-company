@@ -57,3 +57,7 @@ If there are no actions, read the explanation in the card: another member may be
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/event-basics/approve). Updated 2026-11-11. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

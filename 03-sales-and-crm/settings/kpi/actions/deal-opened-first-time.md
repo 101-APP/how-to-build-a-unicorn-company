@@ -80,3 +80,7 @@ A training example; names and numbers are fictional. The **Deal opened for the f
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23bbc-8976-73bf-b4f5-dd4c127a9750). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

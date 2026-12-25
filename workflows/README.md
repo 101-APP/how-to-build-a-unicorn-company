@@ -3,6 +3,7 @@ title: "Business workflows in 101: from the first lead to project profit"
 description: "Nine end-to-end workflows for a construction or renovation company in 101: company setup, CRM, projects, estimates, schedule, accounting, finance, documents, AI and integrations."
 keywords: "101, construction ERP, business processes, workflows, renovation company management"
 lang: en
+permalink: /workflows/
 ---
 
 # Business workflows in 101: from the first lead to project profit
@@ -40,3 +41,7 @@ lang: en
 
 ---
 [Contents](../README.md) · [Interface index](../appendix/interface/README.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

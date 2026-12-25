@@ -143,3 +143,7 @@ Refinements of the action itself, for example **Target stage** (Целевой �
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/01a238da-a86a-77fc-ade5-6585c60912b3). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../GET-101.md)

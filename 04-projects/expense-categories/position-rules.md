@@ -79,3 +79,7 @@ Changing an item price in a specific report and editing the shared price list ar
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/projects/expense-categories/position-rules). Updated 2026-10-27. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

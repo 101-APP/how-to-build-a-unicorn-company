@@ -44,3 +44,7 @@ In the example, after saving on a computer the stage changed from **Incoming** (
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/deals/stages). Updated 2026-11-08. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

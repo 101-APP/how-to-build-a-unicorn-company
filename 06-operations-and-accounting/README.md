@@ -3,6 +3,7 @@ title: "Recording work, materials and money: how to do it in 101"
 description: "The person who did the work or spent the money records it; the responsible person approves it. 20 step-by-step guides."
 keywords: "101, construction ERP, recording work, materials and money"
 lang: en
+permalink: /06-operations-and-accounting/
 ---
 
 # 6. Recording work, materials and money
@@ -54,3 +55,7 @@ lang: en
 
 ---
 Previous: [5. Price lists, templates and estimates](../05-pricing-and-estimates/README.md) · Next: [7. Schedule and plan versus fact](../07-planning/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

@@ -73,3 +73,7 @@ More: [how to configure profit shares in an expense category](../../09-finance/p
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/event-basics/agency). Updated 2026-10-30. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

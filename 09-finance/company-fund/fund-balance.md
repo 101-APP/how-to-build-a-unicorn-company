@@ -36,3 +36,7 @@ If an action is missing, check the selected company and your permissions for thi
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/finance/company-fund/fund-balance). Updated 2026-09-12. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

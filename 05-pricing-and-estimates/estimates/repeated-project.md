@@ -43,3 +43,7 @@ Keep the split by stages so that you can later file reports on completed work. D
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/prices/estimates/repeated-project). Updated 2026-09-21. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

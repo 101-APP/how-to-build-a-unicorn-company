@@ -90,3 +90,7 @@ While Alex Goodman was on vacation, 6 of his tasks on 4 deals were handed to Ann
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23972-6d3a-72fd-b6d4-371923663534). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

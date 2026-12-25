@@ -89,3 +89,7 @@ During the month, Alex Goodman changed task deadlines on 3 deals 7 times: 7 × (
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/sales/settings/kpi/actions/01a23979-0960-710f-af4f-3647265f1a36). Updated 2026-12-03. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../../../GET-101.md)

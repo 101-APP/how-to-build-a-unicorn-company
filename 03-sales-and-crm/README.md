@@ -3,6 +3,7 @@ title: "Sales and CRM: how to do it in 101"
 description: "Every lead has an owner, a stage and a measurable next action. 37 step-by-step guides."
 keywords: "101, construction ERP, sales and crm"
 lang: en
+permalink: /03-sales-and-crm/
 ---
 
 # 3. Sales and CRM
@@ -76,3 +77,7 @@ lang: en
 
 ---
 Previous: [2. Team, roles and access](../02-team-and-access/README.md) · Next: [4. Projects and cost structure](../04-projects/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../GET-101.md)

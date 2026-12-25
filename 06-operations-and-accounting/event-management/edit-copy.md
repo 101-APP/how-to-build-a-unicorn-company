@@ -100,3 +100,7 @@ Before saving, compare the amounts with the items, and afterwards with the event
 
 ---
 Translated from the Russian article in the [101 help center](https://101-app.com/help/app/accounting/event-management/edit-copy). Updated 2026-11-16. Interface labels are given in English with the original Russian label in parentheses.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)

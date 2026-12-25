@@ -72,3 +72,7 @@ Next, you can [send a regular or guest link](meeting-invite.md) or [set up your 
 
 ---
 Official English article in the [101 help center](https://101-app.com/en/help/app/communication/meetings/meetings). Updated 2026-11-14.
+
+<!-- 101-footer -->
+---
+[101 — ERP for construction and renovation companies](https://101-app.com) · [Get 101](../../GET-101.md)
