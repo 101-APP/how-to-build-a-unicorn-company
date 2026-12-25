@@ -1,0 +1,33 @@
+# How to Build a Unicorn Company
+
+> An open operating manual for a project-based company, by the team behind 101 (https://101-app.com), an ERP for construction and renovation. Each chapter gives a principle, rules, and links to step-by-step instructions.
+
+## Chapters
+
+- [Foundation: one workspace for the whole company](01-foundation/README.md): A company starts scaling the day its work stops living in private chats and spreadsheets.
+- [Team, roles and access](02-team-and-access/README.md): Access is designed, not granted by default.
+- [Sales and CRM](03-sales-and-crm/README.md): Every lead has an owner, a stage and a measurable next action.
+- [Projects and cost structure](04-projects/README.md): The project is the unit of profit: everything is attached to it.
+- [Price lists, templates and estimates](05-pricing-and-estimates/README.md): Price the work before doing it, from a single source of prices.
+- [Recording work, materials and money](06-operations-and-accounting/README.md): The person who did the work or spent the money records it; the responsible person approves it.
+- [Schedule and plan versus fact](07-planning/README.md): A plan is useful only if it is compared with fact, in time and in money.
+- [Tasks and execution](08-tasks/README.md): A task has one assignee, a deadline, a source and an accepted result.
+- [Balances, profit and the company fund](09-finance/README.md): Know who owes whom, and what each project earned, at any moment.
+- [Documents, files and photo evidence](10-documents-and-files/README.md): Documents are generated from the records, never typed by hand.
+- [Communication and meetings](11-communication/README.md): Conversation stays next to the work it is about.
+- [Knowledge base](12-knowledge-base/README.md): What the company knows is written down and has an access level.
+- [AI assistant](13-ai/README.md): AI does routine actions by chat or voice; a human checks the result.
+- [Integrations and API](14-integrations/README.md): The system connects to the tools the team already uses.
+
+## Appendix
+
+- [Subscription and payment](appendix/billing/README.md)
+- [Troubleshooting](appendix/troubleshooting/README.md)
+
+## Source
+
+- [101 help center](https://101-app.com/help/app)
+
+## License
+
+- [MIT](LICENSE): free to use, copy, adapt and republish.
