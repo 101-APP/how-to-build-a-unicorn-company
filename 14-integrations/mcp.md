@@ -291,6 +291,7 @@ In 101, open “Products and solutions” and click “Connect” on the “101 
 - Next: [How to get started with the 101 API](public-api.md)
 - Chapter: [14. Integrations and API](README.md)
 - Workflow: [Automate with AI and integrations: assistant, MCP, ChatGPT, API, CRM and 1C](../workflows/09-ai-and-integrations.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../workflows/README.md) · [Interface index: buttons and sections](../appendix/interface/README.md)
 
 ---

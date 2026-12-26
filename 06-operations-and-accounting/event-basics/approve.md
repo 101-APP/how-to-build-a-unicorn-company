@@ -53,6 +53,7 @@ If there are no actions, read the explanation in the card: another member may be
 - Workflow: [Price the work: price list, templates and stage estimates in 101](../../workflows/04-price-and-estimate.md)
 - Workflow: [Record work, materials and money: reports, transfers, income and approval](../../workflows/06-record-work-and-money.md)
 - Workflow: [Automate with AI and integrations: assistant, MCP, ChatGPT, API, CRM and 1C](../../workflows/09-ai-and-integrations.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../../workflows/README.md) · [Interface index: buttons and sections](../../appendix/interface/README.md)
 
 ---

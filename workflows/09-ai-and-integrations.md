@@ -33,9 +33,9 @@ Routine actions are done by chat or voice, external systems exchange data with 1
 - An assistant sees only what your account sees.
 - Deleting an event or changing its status cannot be done through an assistant: a person confirms financial events in 101 ([why](../06-operations-and-accounting/event-basics/approve.md)).
 
-## Back to the start
+## Next
 
-[All workflows](README.md)
+[An AI agent for every department](10-ai-agent-across-departments.md)
 
 ---
 Buttons are named as in the linked guides, where each label is also given in the original Russian. Full list: [Interface index](../appendix/interface/README.md).

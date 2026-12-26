@@ -1,7 +1,7 @@
 ---
 title: "Cómo crear una empresa unicornio: manual operativo y guías del ERP 101"
-description: "Un manual operativo abierto para empresas que trabajan por proyectos: 14 capítulos, 9 flujos de trabajo de principio a fin y 205 guías paso a paso para gestionar ventas, presupuestos, proyectos, dinero y documentos en 101."
-keywords: "101, ERP de construcción, software para empresas de reformas, manual operativo de empresa, procesos de negocio, CRM, presupuestos, contabilidad de proyectos"
+description: "Un manual de empresa abierto: cómo organizar ventas, presupuestos, proyectos, dinero y conocimiento, y gestionar cada departamento con un agente de IA que conoce su empresa. 14 capítulos, 10 flujos de trabajo, 205 guías."
+keywords: "manual de empresa, guía para startups, sistema operativo de negocio, agente de IA para empresas, cómo dirigir una empresa, 101, ERP de construcción, software para empresas de reformas, manual operativo de empresa, procesos de negocio, CRM, presupuestos, contabilidad de proyectos"
 lang: es
 permalink: /es/
 ---
@@ -11,11 +11,23 @@ permalink: /es/
 <!-- 101-languages -->
 [English](README.md) · [Русский](README.ru.md) · **Español** · [Oʻzbekcha](README.uz.md) · [ქართული](README.ka.md) · [Bahasa Indonesia](README.id.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
-Un manual operativo abierto para una empresa: cómo las ventas, los presupuestos, los proyectos, las personas, el dinero, los documentos y el conocimiento encajan en un solo sistema.
+Un manual de empresa abierto: cómo organizar un negocio para que las ventas, los presupuestos, los proyectos, las personas, el dinero, los documentos y el conocimiento funcionen como un solo sistema, y cómo un agente de IA que conoce la empresa desde dentro ayuda a cada departamento a gestionarlo.
 
 Lo escribe el equipo de [101](https://101-app.com/es), un ERP para empresas de construcción y reformas, y está elaborado a partir de nuestro centro de ayuda público. Los ejemplos provienen de la construcción, pero la estructura sirve para cualquier negocio basado en proyectos: agencias, estudios, ingeniería, reparaciones, producción por encargo.
 
 Esto no es una promesa de valoración. Es el conjunto de reglas que una empresa necesita antes de que el crecimiento deje de sostenerse y la rompa.
+
+## Un agente de IA que conoce su empresa desde dentro
+
+El manual se basa en un solo mecanismo: lo que la empresa pone por escrito, la IA puede usarlo.
+
+- **Trabaja dentro de sus datos.** El [asistente de IA de 101](13-ai/assistant.md) lee los mismos proyectos, presupuestos, tareas, registros de dinero y base de conocimiento que su equipo, dentro de los permisos de cada persona.
+- **La base de conocimiento lo alimenta.** Cada procedimiento que añade a la [base de conocimiento](12-knowledge-base/README.md) es uno que el asistente puede encontrar, explicar y aplicar. Llenar la base de conocimiento es la forma de enseñarle su empresa.
+- **Actúa, no solo responde.** Pídaselo en lenguaje corriente o por voz y creará el presupuesto, el informe de compra, el registro de ingreso o la tarea, con su lista de precios y la estructura de sus proyectos.
+- **Lo usa cada departamento.** Ventas, presupuestos, dirección de proyectos, obra y finanzas obtienen respuestas a partir de las cifras y las reglas de la propia empresa.
+- **Una persona sigue al mando.** El dinero siempre lo aprueba una persona, y cada registro creado se puede abrir y comprobar.
+
+Cómo configurarlo, con instrucciones para cada departamento: [Un agente de IA para cada departamento](workflows/10-ai-agent-across-departments.md). ¿Ya usa ChatGPT o Claude? Conéctelos a los mismos datos: [plugin para ChatGPT](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
 ## El recorrido de un pedido
 
@@ -29,7 +41,7 @@ Esto no es una promesa de valoración. Es el conjunto de reglas que una empresa 
 
 ## Empiece aquí
 
-- [Flujos de trabajo](workflows/README.md): nueve algoritmos numerados que llevan un pedido desde el primer lead hasta el beneficio, con los botones que hay que pulsar en cada paso.
+- [Flujos de trabajo](workflows/README.md): diez algoritmos numerados que llevan un pedido desde el primer lead hasta el beneficio, con los botones que hay que pulsar en cada paso.
 - [Índice de la interfaz](appendix/interface/README.md): 1086 botones, pestañas, campos y secciones de la aplicación 101, cada uno con su etiqueta en ruso, su función y la guía que lo explica.
 - Capítulos más abajo: un principio, las reglas y, a continuación, todas las guías paso a paso sobre el tema.
 
@@ -44,6 +56,7 @@ Esto no es una promesa de valoración. Es el conjunto de reglas que una empresa 
 7. [Controlar el dinero y el beneficio](workflows/07-control-money-and-profit.md)
 8. [Documentos y cierre](workflows/08-documents-and-closing.md)
 9. [IA e integraciones](workflows/09-ai-and-integrations.md)
+10. [Un agente de IA para cada departamento](workflows/10-ai-agent-across-departments.md)
 
 ## Contenido
 

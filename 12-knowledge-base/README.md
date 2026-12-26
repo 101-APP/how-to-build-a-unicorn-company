@@ -27,6 +27,7 @@ permalink: /12-knowledge-base/
 ## Workflows that use this chapter
 
 - [Close the project: documents, customer reports, archive](../workflows/08-documents-and-closing.md)
+- [An AI agent for every department](../workflows/10-ai-agent-across-departments.md)
 
 ---
 Previous: [11. Communication and meetings](../11-communication/README.md) · Next: [13. AI assistant](../13-ai/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

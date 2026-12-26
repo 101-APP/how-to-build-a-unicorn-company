@@ -26,6 +26,7 @@ permalink: /13-ai/
 ## Workflows that use this chapter
 
 - [Automate with AI and integrations](../workflows/09-ai-and-integrations.md)
+- [An AI agent for every department](../workflows/10-ai-agent-across-departments.md)
 
 ---
 Previous: [12. Knowledge base](../12-knowledge-base/README.md) · Next: [14. Integrations and API](../14-integrations/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

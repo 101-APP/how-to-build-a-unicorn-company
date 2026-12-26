@@ -1,7 +1,7 @@
 ---
 title: "Cara Membangun Perusahaan Unicorn: manual operasional dan panduan ERP 101"
-description: "Manual operasional terbuka untuk perusahaan berbasis proyek: 14 bab, 9 alur kerja menyeluruh, dan 205 panduan langkah demi langkah untuk mengelola penjualan, estimasi biaya, proyek, uang, dan dokumen di 101."
-keywords: "101, ERP konstruksi, software usaha renovasi, manual operasional perusahaan, proses bisnis, CRM, estimasi biaya, akuntansi proyek"
+description: "Buku panduan perusahaan yang terbuka: cara menata penjualan, estimasi biaya, proyek, uang, dan pengetahuan, serta menjalankan setiap departemen dengan agen AI yang mengenal perusahaan Anda. 14 bab, 10 alur kerja, 205 panduan."
+keywords: "buku panduan perusahaan, playbook startup, sistem operasi bisnis, agen AI untuk bisnis, cara menjalankan perusahaan, 101, ERP konstruksi, software usaha renovasi, manual operasional perusahaan, proses bisnis, CRM, estimasi biaya, akuntansi proyek"
 lang: id
 permalink: /id/
 ---
@@ -11,11 +11,23 @@ permalink: /id/
 <!-- 101-languages -->
 [English](README.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Oʻzbekcha](README.uz.md) · [ქართული](README.ka.md) · **Bahasa Indonesia** · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
-Manual operasional terbuka untuk perusahaan: bagaimana penjualan, estimasi biaya, proyek, orang, uang, dokumen, dan pengetahuan menyatu dalam satu sistem.
+Buku panduan perusahaan yang terbuka: cara menata bisnis agar penjualan, estimasi biaya, proyek, orang, uang, dokumen, dan pengetahuan bekerja sebagai satu sistem, dan bagaimana agen AI yang mengenal perusahaan dari dalam membantu setiap departemen menjalankannya.
 
 Manual ini ditulis oleh tim di balik [101](https://101-app.com/id), ERP untuk perusahaan konstruksi dan renovasi, dan disusun dari pusat bantuan publik kami. Contohnya berasal dari konstruksi, tetapi strukturnya berlaku untuk bisnis berbasis proyek apa pun: agensi, studio, teknik, perbaikan, produksi berdasarkan pesanan.
 
 Ini bukan janji valuasi. Ini adalah seperangkat aturan yang dibutuhkan perusahaan sebelum pertumbuhan mulai merusaknya.
+
+## Agen AI yang mengenal perusahaan Anda dari dalam
+
+Buku panduan ini dibangun di atas satu mekanisme: apa yang dituliskan perusahaan dapat digunakan oleh AI.
+
+- **Ia bekerja di dalam data Anda.** [Asisten AI 101](13-ai/assistant.md) membaca proyek, estimasi biaya, tugas, catatan keuangan, dan basis pengetahuan yang sama dengan tim Anda, sesuai izin masing-masing orang.
+- **Basis pengetahuan menjadi asupannya.** Setiap prosedur yang Anda tambahkan ke [basis pengetahuan](12-knowledge-base/README.md) dapat ditemukan, dijelaskan, dan diterapkan oleh asisten. Mengisi basis pengetahuan adalah cara Anda mengajarinya tentang perusahaan Anda.
+- **Ia bertindak, tidak hanya menjawab.** Sampaikan dengan bahasa sehari-hari atau lewat suara, lalu ia membuat estimasi biaya, laporan pembelian, catatan pemasukan, atau tugas, dengan daftar harga dan struktur proyek Anda.
+- **Setiap departemen memakainya.** Penjualan, estimasi biaya, manajemen proyek, pekerjaan lapangan, dan keuangan masing-masing mendapat jawaban dari angka dan aturan perusahaan sendiri.
+- **Manusia tetap memegang kendali.** Persetujuan uang selalu dilakukan oleh manusia, dan setiap catatan yang dibuat dapat dibuka dan diperiksa.
+
+Cara menyiapkannya, dengan contoh perintah untuk setiap departemen: [Agen AI untuk setiap departemen](workflows/10-ai-agent-across-departments.md). Sudah memakai ChatGPT atau Claude? Hubungkan keduanya ke data yang sama: [plugin ChatGPT](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
 ## Perjalanan satu pesanan
 
@@ -29,7 +41,7 @@ Ini bukan janji valuasi. Ini adalah seperangkat aturan yang dibutuhkan perusahaa
 
 ## Mulai dari sini
 
-- [Alur kerja](workflows/README.md): sembilan algoritma bernomor yang membawa satu pesanan dari prospek pertama hingga laba, lengkap dengan tombol yang harus ditekan di setiap langkah.
+- [Alur kerja](workflows/README.md): sepuluh algoritma bernomor yang membawa satu pesanan dari prospek pertama hingga laba, lengkap dengan tombol yang harus ditekan di setiap langkah.
 - [Indeks antarmuka](appendix/interface/README.md): 1.086 tombol, tab, kolom isian, dan bagian di aplikasi 101, masing-masing dengan label bahasa Rusianya, fungsinya, dan panduan yang menjelaskannya.
 - Bab-bab di bawah: sebuah prinsip, aturannya, lalu semua panduan langkah demi langkah tentang topik tersebut.
 
@@ -44,6 +56,7 @@ Ini bukan janji valuasi. Ini adalah seperangkat aturan yang dibutuhkan perusahaa
 7. [Mengendalikan uang dan laba](workflows/07-control-money-and-profit.md)
 8. [Dokumen dan penutupan](workflows/08-documents-and-closing.md)
 9. [AI dan integrasi](workflows/09-ai-and-integrations.md)
+10. [Agen AI untuk setiap departemen](workflows/10-ai-agent-across-departments.md)
 
 ## Daftar isi
 

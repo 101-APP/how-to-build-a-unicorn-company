@@ -50,6 +50,7 @@ Check the resulting stages, conditions and quality control before using them. Ve
 - Previous: [Work templates](templates.md)
 - Chapter: [5. Price lists, templates and estimates](../README.md)
 - Workflow: [Price the work: price list, templates and stage estimates in 101](../../workflows/04-price-and-estimate.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../../workflows/README.md) · [Interface index: buttons and sections](../../appendix/interface/README.md)
 
 ---

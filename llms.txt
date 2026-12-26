@@ -14,6 +14,7 @@
 - [Control money: balances, plan versus actual, profit, Company Fund](workflows/07-control-money-and-profit.md)
 - [Close the project: documents, customer reports, archive](workflows/08-documents-and-closing.md)
 - [Automate with AI and integrations](workflows/09-ai-and-integrations.md)
+- [An AI agent for every department](workflows/10-ai-agent-across-departments.md)
 
 ## Reference
 

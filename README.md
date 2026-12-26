@@ -1,7 +1,7 @@
 ---
 title: "How to Build a Unicorn Company: operating manual and 101 ERP guides"
-description: "An open operating manual for a project-based company: 14 chapters, 9 end-to-end workflows and 205 step-by-step guides to running sales, estimates, projects, money and documents in 101."
-keywords: "101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting"
+description: "An open company handbook: how to set up sales, estimates, projects, money and knowledge, and run every department with an AI agent that knows your company. 14 chapters, 10 workflows, 205 guides."
+keywords: "company handbook, startup playbook, business operating system, AI agent for business, how to run a company, 101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting"
 lang: en
 permalink: /
 ---
@@ -11,11 +11,23 @@ permalink: /
 <!-- 101-languages -->
 **English** · [Русский](README.ru.md) · [Español](README.es.md) · [Oʻzbekcha](README.uz.md) · [ქართული](README.ka.md) · [Bahasa Indonesia](README.id.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md)
 
-An open operating manual for a company: how sales, estimates, projects, people, money, documents and knowledge fit together in one system.
+An open company handbook: how to set up a business so that sales, estimates, projects, people, money, documents and knowledge work as one system, and how an AI agent that knows the company from the inside helps every department run it.
 
 It is written by the team behind [101](https://101-app.com), an ERP for construction and renovation companies, and is built from our public help center. The examples come from construction, but the structure applies to any project-based business: agencies, studios, engineering, repair, production to order.
 
 This is not a promise of a valuation. It is the set of rules a company needs before growth stops breaking it.
+
+## An AI agent that knows your company from the inside
+
+The handbook is built around one mechanism: what the company writes down, the AI can use.
+
+- **It works inside your data.** The [101 AI assistant](13-ai/assistant.md) reads the same projects, estimates, tasks, money records and knowledge base as your team, within each person's permissions.
+- **The knowledge base feeds it.** Every procedure you add to the [knowledge base](12-knowledge-base/README.md) is one the assistant can find, explain and apply. Filling the knowledge base is how you teach it your company.
+- **It acts, not only answers.** Tell it in plain language or by voice and it creates the estimate, the purchase report, the income record or the task, with your price list and your project structure.
+- **Every department uses it.** Sales, estimating, project management, site work and finance each get answers from the company's own numbers and rules.
+- **A person stays in charge.** Approving money is always done by a human, and every created record can be opened and checked.
+
+How to set it up, with prompts for each department: [An AI agent for every department](workflows/10-ai-agent-across-departments.md). Already use ChatGPT or Claude? Connect them to the same data: [ChatGPT plugin](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
 ## The path of one order
 
@@ -29,7 +41,7 @@ This is not a promise of a valuation. It is the set of rules a company needs bef
 
 ## Start here
 
-- [Workflows](workflows/README.md): nine numbered algorithms that take one order from the first lead to profit, with the buttons to press at each step.
+- [Workflows](workflows/README.md): ten numbered algorithms that take one order from the first lead to profit, with the buttons to press at each step.
 - [Interface index](appendix/interface/README.md): 1,086 buttons, tabs, fields and sections of the 101 app, each with its Russian label, what it does and the guide that explains it.
 - Chapters below: a principle, the rules, then every step-by-step guide on the topic.
 
@@ -44,6 +56,7 @@ This is not a promise of a valuation. It is the set of rules a company needs bef
 7. [Control money and profit](workflows/07-control-money-and-profit.md)
 8. [Documents and closing](workflows/08-documents-and-closing.md)
 9. [AI and integrations](workflows/09-ai-and-integrations.md)
+10. [An AI agent for every department](workflows/10-ai-agent-across-departments.md)
 
 ## Contents
 

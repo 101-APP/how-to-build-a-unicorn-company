@@ -35,6 +35,7 @@ Before sharing material outside your team, check what information is on the page
 - Previous: [How to choose a knowledge base access level](permissions.md)
 - Next: [How to read nested knowledge base pages](page-tree.md)
 - Chapter: [12. Knowledge base](README.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../workflows/README.md) · [Interface index: buttons and sections](../appendix/interface/README.md)
 
 ---

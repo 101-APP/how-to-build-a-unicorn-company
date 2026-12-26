@@ -46,6 +46,7 @@ The **Access permissions** button is also at the top of the knowledge base page.
 - Next: [Where to find public link settings](public-page.md)
 - Chapter: [12. Knowledge base](README.md)
 - Workflow: [Close the project: acceptance certificates, reports for the customer and archive](../workflows/08-documents-and-closing.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../workflows/README.md) · [Interface index: buttons and sections](../appendix/interface/README.md)
 
 ---

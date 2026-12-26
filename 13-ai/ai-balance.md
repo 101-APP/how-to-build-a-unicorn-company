@@ -29,6 +29,7 @@ Your AI token balance and charge history show what you have available and how it
 - Next: [How to use the AI assistant in the 101 chat](assistant.md)
 - Chapter: [13. AI assistant](README.md)
 - Workflow: [Automate with AI and integrations: assistant, MCP, ChatGPT, API, CRM and 1C](../workflows/09-ai-and-integrations.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../workflows/README.md) · [Interface index: buttons and sections](../appendix/interface/README.md)
 
 ---

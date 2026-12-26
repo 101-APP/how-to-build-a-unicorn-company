@@ -264,6 +264,7 @@ Page parameters, result size, sorting, and filters may differ between methods. U
 - Next: [How to link a Yandex Disk folder to a project and work with files](yandex-disk.md)
 - Chapter: [14. Integrations and API](README.md)
 - Workflow: [Automate with AI and integrations: assistant, MCP, ChatGPT, API, CRM and 1C](../workflows/09-ai-and-integrations.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../workflows/README.md) · [Interface index: buttons and sections](../appendix/interface/README.md)
 
 ---

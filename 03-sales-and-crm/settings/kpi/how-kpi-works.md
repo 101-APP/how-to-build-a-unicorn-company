@@ -220,6 +220,7 @@ Other articles of this section are in the "[Performance (KPI)](../../README.md)"
 - Next: [Point scales](kpi-score-scales.md)
 - Chapter: [3. Sales and CRM](../../README.md)
 - Workflow: [From lead to deal: set up the CRM pipeline, lead sources, distribution and KPI](../../../workflows/02-lead-to-deal.md)
+- Workflow: [An AI agent for every department: how to make AI know your company from the inside](../../../workflows/10-ai-agent-across-departments.md)
 - [All workflows, from lead to profit](../../../workflows/README.md) · [Interface index: buttons and sections](../../../appendix/interface/README.md)
 
 ---
