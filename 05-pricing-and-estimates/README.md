@@ -16,6 +16,7 @@ permalink: /05-pricing-and-estimates/
 - Typical work is packed into templates with formulas and variables.
 - A work specification states what is included, how it is done and how quality is checked.
 - An estimate is assembled from the price list, a template, another estimate or a file.
+- Quantities can be taken off a 3D model that ChatGPT builds from the project drawings: [how it works](../workflows/11-estimate-from-3d-model.md).
 - The estimate later becomes the report: nobody types the same lines twice.
 
 ## All guides in this chapter (21)
@@ -53,6 +54,7 @@ permalink: /05-pricing-and-estimates/
 ## Workflows that use this chapter
 
 - [Price the work: price list, templates and stage estimates](../workflows/04-price-and-estimate.md)
+- [Construction estimate from a 3D model](../workflows/11-estimate-from-3d-model.md)
 - [Record work, materials and money](../workflows/06-record-work-and-money.md)
 
 ---

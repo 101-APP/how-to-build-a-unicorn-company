@@ -1,7 +1,7 @@
 ---
 title: "Cómo crear una empresa unicornio: manual operativo y guías del ERP 101"
-description: "Un manual de empresa abierto: cómo organizar ventas, presupuestos, proyectos, dinero y conocimiento, y gestionar cada departamento con un agente de IA que conoce su empresa. 14 capítulos, 10 flujos de trabajo, 205 guías."
-keywords: "manual de empresa, guía para startups, sistema operativo de negocio, agente de IA para empresas, cómo dirigir una empresa, 101, ERP de construcción, software para empresas de reformas, manual operativo de empresa, procesos de negocio, CRM, presupuestos, contabilidad de proyectos"
+description: "Un manual de empresa abierto: cómo organizar ventas, presupuestos, proyectos, dinero y conocimiento, y gestionar cada departamento con un agente de IA que conoce su empresa. 14 capítulos, 11 flujos de trabajo, 205 guías."
+keywords: "manual de empresa, guía para startups, sistema operativo de negocio, agente de IA para empresas, cómo dirigir una empresa, 101, ERP de construcción, software para empresas de reformas, manual operativo de empresa, procesos de negocio, CRM, presupuestos, contabilidad de proyectos, presupuesto de obra a partir de un modelo 3D, mediciones con IA"
 lang: es
 permalink: /es/
 ---
@@ -29,6 +29,12 @@ El manual se basa en un solo mecanismo: lo que la empresa pone por escrito, la I
 
 Cómo configurarlo, con instrucciones para cada departamento: [Un agente de IA para cada departamento](workflows/10-ai-agent-across-departments.md). ¿Ya usa ChatGPT o Claude? Conéctelos a los mismos datos: [plugin para ChatGPT](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
+## Presupuestos de obra a partir de un modelo 3D
+
+Adjunte el proyecto en ChatGPT con el plugin de 101. El asistente lee los planos acotados, construye un modelo 3D en formato IFC, mide en él superficies, longitudes, volúmenes y unidades, los valora con su propia lista de precios y crea el presupuesto en 101. Primero muestra el modelo, las mediciones y sus preguntas; una persona confirma.
+
+[Cómo obtener un presupuesto a partir de un modelo 3D, paso a paso (en inglés)](workflows/11-estimate-from-3d-model.md) · [Abrir el plugin de 101 en ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_697254461bb0819199d9f896114e1b98?q=101)
+
 ## El recorrido de un pedido
 
 1. Llega un lead y se le asigna un responsable y una etapa — [Ventas y CRM](03-sales-and-crm/README.md)
@@ -41,7 +47,7 @@ Cómo configurarlo, con instrucciones para cada departamento: [Un agente de IA p
 
 ## Empiece aquí
 
-- [Flujos de trabajo](workflows/README.md): diez algoritmos numerados que llevan un pedido desde el primer lead hasta el beneficio, con los botones que hay que pulsar en cada paso.
+- [Flujos de trabajo](workflows/README.md): once algoritmos numerados que llevan un pedido desde el primer lead hasta el beneficio, con los botones que hay que pulsar en cada paso.
 - [Índice de la interfaz](appendix/interface/README.md): 1086 botones, pestañas, campos y secciones de la aplicación 101, cada uno con su etiqueta en ruso, su función y la guía que lo explica.
 - Capítulos más abajo: un principio, las reglas y, a continuación, todas las guías paso a paso sobre el tema.
 
@@ -57,6 +63,7 @@ Cómo configurarlo, con instrucciones para cada departamento: [Un agente de IA p
 8. [Documentos y cierre](workflows/08-documents-and-closing.md)
 9. [IA e integraciones](workflows/09-ai-and-integrations.md)
 10. [Un agente de IA para cada departamento](workflows/10-ai-agent-across-departments.md)
+11. [Presupuesto a partir de un modelo 3D](workflows/11-estimate-from-3d-model.md)
 
 ## Contenido
 

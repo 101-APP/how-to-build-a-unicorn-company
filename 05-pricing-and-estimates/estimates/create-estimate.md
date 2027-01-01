@@ -93,6 +93,7 @@ If the sources are not visible in a phone browser when adding items, select the 
 - Next: [How to add items from a price list, template, another estimate or manually](estimate-items.md)
 - Chapter: [5. Price lists, templates and estimates](../README.md)
 - Workflow: [Price the work: price list, templates and stage estimates in 101](../../workflows/04-price-and-estimate.md)
+- Workflow: [Construction estimate from a 3D model](../../workflows/11-estimate-from-3d-model.md)
 - [All workflows, from lead to profit](../../workflows/README.md) · [Interface index: buttons and sections](../../appendix/interface/README.md)
 
 ---

@@ -47,6 +47,7 @@ Pasting is available when the rules of the selected category allow custom items.
 - Previous: [How to report against an estimate without re-entering items](estimate-to-report.md)
 - Chapter: [5. Price lists, templates and estimates](../README.md)
 - Workflow: [Price the work: price list, templates and stage estimates in 101](../../workflows/04-price-and-estimate.md)
+- Workflow: [Construction estimate from a 3D model](../../workflows/11-estimate-from-3d-model.md)
 - [All workflows, from lead to profit](../../workflows/README.md) · [Interface index: buttons and sections](../../appendix/interface/README.md)
 
 ---

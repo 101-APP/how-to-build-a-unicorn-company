@@ -1,7 +1,7 @@
 ---
 title: "Cara Membangun Perusahaan Unicorn: manual operasional dan panduan ERP 101"
-description: "Buku panduan perusahaan yang terbuka: cara menata penjualan, estimasi biaya, proyek, uang, dan pengetahuan, serta menjalankan setiap departemen dengan agen AI yang mengenal perusahaan Anda. 14 bab, 10 alur kerja, 205 panduan."
-keywords: "buku panduan perusahaan, playbook startup, sistem operasi bisnis, agen AI untuk bisnis, cara menjalankan perusahaan, 101, ERP konstruksi, software usaha renovasi, manual operasional perusahaan, proses bisnis, CRM, estimasi biaya, akuntansi proyek"
+description: "Buku panduan perusahaan yang terbuka: cara menata penjualan, estimasi biaya, proyek, uang, dan pengetahuan, serta menjalankan setiap departemen dengan agen AI yang mengenal perusahaan Anda. 14 bab, 11 alur kerja, 205 panduan."
+keywords: "buku panduan perusahaan, playbook startup, sistem operasi bisnis, agen AI untuk bisnis, cara menjalankan perusahaan, 101, ERP konstruksi, software usaha renovasi, manual operasional perusahaan, proses bisnis, CRM, estimasi biaya, akuntansi proyek, RAB dari model 3D, menghitung volume pekerjaan dengan AI"
 lang: id
 permalink: /id/
 ---
@@ -29,6 +29,12 @@ Buku panduan ini dibangun di atas satu mekanisme: apa yang dituliskan perusahaan
 
 Cara menyiapkannya, dengan contoh perintah untuk setiap departemen: [Agen AI untuk setiap departemen](workflows/10-ai-agent-across-departments.md). Sudah memakai ChatGPT atau Claude? Hubungkan keduanya ke data yang sama: [plugin ChatGPT](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
+## Estimasi biaya konstruksi (RAB) dari model 3D
+
+Lampirkan proyek desain di ChatGPT dengan plugin 101. Asisten membaca gambar yang memiliki ukuran, membangun model 3D dalam format IFC, mengambil luas, panjang, volume, dan jumlah dari model itu, menghitung harganya dari daftar harga Anda sendiri, lalu membuat estimasi biaya di 101. Ia menampilkan model, volume pekerjaan, dan pertanyaannya terlebih dahulu; manusia yang mengonfirmasi.
+
+[Cara membuat estimasi biaya dari model 3D, langkah demi langkah (dalam bahasa Inggris)](workflows/11-estimate-from-3d-model.md) · [Buka plugin 101 di ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_697254461bb0819199d9f896114e1b98?q=101)
+
 ## Perjalanan satu pesanan
 
 1. Prospek masuk lalu mendapat penanggung jawab dan tahap — [Penjualan dan CRM](03-sales-and-crm/README.md)
@@ -41,7 +47,7 @@ Cara menyiapkannya, dengan contoh perintah untuk setiap departemen: [Agen AI unt
 
 ## Mulai dari sini
 
-- [Alur kerja](workflows/README.md): sepuluh algoritma bernomor yang membawa satu pesanan dari prospek pertama hingga laba, lengkap dengan tombol yang harus ditekan di setiap langkah.
+- [Alur kerja](workflows/README.md): sebelas algoritma bernomor yang membawa satu pesanan dari prospek pertama hingga laba, lengkap dengan tombol yang harus ditekan di setiap langkah.
 - [Indeks antarmuka](appendix/interface/README.md): 1.086 tombol, tab, kolom isian, dan bagian di aplikasi 101, masing-masing dengan label bahasa Rusianya, fungsinya, dan panduan yang menjelaskannya.
 - Bab-bab di bawah: sebuah prinsip, aturannya, lalu semua panduan langkah demi langkah tentang topik tersebut.
 
@@ -57,6 +63,7 @@ Cara menyiapkannya, dengan contoh perintah untuk setiap departemen: [Agen AI unt
 8. [Dokumen dan penutupan](workflows/08-documents-and-closing.md)
 9. [AI dan integrasi](workflows/09-ai-and-integrations.md)
 10. [Agen AI untuk setiap departemen](workflows/10-ai-agent-across-departments.md)
+11. [Estimasi biaya dari model 3D](workflows/11-estimate-from-3d-model.md)
 
 ## Daftar isi
 

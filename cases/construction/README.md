@@ -30,7 +30,7 @@ Example: a customer asks for an apartment renovation.
 | 1 | Lead | The request lands in the CRM and gets a responsible manager and a stage | [Sales and CRM](../../03-sales-and-crm/README.md) | [Create a deal](https://101-app.com/help/app/sales/deals/deals), [pipelines](https://101-app.com/help/app/sales/deals/pipelines), [website forms](https://101-app.com/help/app/sales/sources/01a217a4-1a4a-7229-b722-223379f4c660) |
 | 2 | Measurements | Rooms are measured, including with a compatible iPhone | [Pricing and estimates](../../05-pricing-and-estimates/README.md) | [LiDAR measurements](https://101-app.com/help/app/prices/estimates/lidar) |
 | 3 | Price list | Works and materials have a customer price and a cost price | [Pricing and estimates](../../05-pricing-and-estimates/README.md) | [Ready-made price list](https://101-app.com/help/app/prices/price-lists/ready-made), [import from Excel](https://101-app.com/help/app/prices/price-lists/import), [masters with different prices](https://101-app.com/help/app/prices/price-lists/different-master-prices) |
-| 4 | Estimate | The estimator assembles the estimate from the price list, templates or a file | [Pricing and estimates](../../05-pricing-and-estimates/README.md) | [Create an estimate](https://101-app.com/help/app/prices/estimates/create-estimate), [add items](https://101-app.com/help/app/prices/estimates/estimate-items), [combined estimate](https://101-app.com/help/app/prices/estimates/combined-estimate) |
+| 4 | Estimate | The estimator assembles the estimate from the price list, templates or a file, or takes quantities off a [3D model built from the project](../../workflows/11-estimate-from-3d-model.md) | [Pricing and estimates](../../05-pricing-and-estimates/README.md) | [Create an estimate](https://101-app.com/help/app/prices/estimates/create-estimate), [add items](https://101-app.com/help/app/prices/estimates/estimate-items), [combined estimate](https://101-app.com/help/app/prices/estimates/combined-estimate) |
 | 5 | Project and customer | A project is opened, the customer and the team are added, expense categories are set | [Projects](../../04-projects/README.md), [Team and access](../../02-team-and-access/README.md) | [Create a project](https://101-app.com/help/app/projects/project-settings/create), [add a customer](https://101-app.com/help/app/projects/project-settings/add-customer), [project members](https://101-app.com/help/app/team/access/project-members), [show project data to the customer](https://101-app.com/help/app/team/access/share-project-data) |
 | 6 | Schedule | Work is planned on a Gantt chart built from the estimate | [Planning](../../07-planning/README.md) | [Estimate on the Gantt chart](https://101-app.com/help/app/planning/gantt/gantt-estimate), [share the schedule](https://101-app.com/help/app/planning/gantt/public-gantt) |
 | 7 | Procurement and tasks | Purchases and work are assigned as tasks generated from the estimate | [Tasks](../../08-tasks/README.md) | [Procurement from the estimate](https://101-app.com/help/app/tasks/procurement), [create a task](https://101-app.com/help/app/tasks/create-task) |
@@ -70,6 +70,9 @@ Use 101. Compare income and expenses for the project "Apartment on Lenina 12" an
 ```
 ```
 Use 101. Find the items for wall plastering in our price list and prepare an estimate for 48 m².
+```
+```
+Use 101. The design project is attached. Build a 3D model from it, take off the quantities and show them with your questions before creating the estimate.
 ```
 ```
 Use 101. Show overdue tasks by project and who is responsible.

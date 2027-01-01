@@ -36,6 +36,7 @@ Before using the result, verify the measurement on site. The ability to measure 
 - Next: [How to speed up estimating a typical project](repeated-project.md)
 - Chapter: [5. Price lists, templates and estimates](../README.md)
 - Workflow: [Price the work: price list, templates and stage estimates in 101](../../workflows/04-price-and-estimate.md)
+- Workflow: [Construction estimate from a 3D model](../../workflows/11-estimate-from-3d-model.md)
 - [All workflows, from lead to profit](../../workflows/README.md) · [Interface index: buttons and sections](../../appendix/interface/README.md)
 
 ---

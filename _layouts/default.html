@@ -11,6 +11,12 @@
 <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
 {% assign alt_langs = "ru,es,uz,ka,id,hi,ar" | split: "," %}{% for l in alt_langs %}<link rel="alternate" hreflang="{{ l }}" href="{{ '/' | append: l | append: '/' | absolute_url }}">
 {% endfor %}{% endif %}
+{% assign model_pages = "workflows/11-estimate-from-3d-model.md,workflows/11-estimate-from-3d-model.ru.md" | split: "," %}
+{% if model_pages contains page.path %}
+<link rel="alternate" hreflang="en" href="{{ '/workflows/estimate-from-3d-model/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/workflows/estimate-from-3d-model/' | absolute_url }}">
+<link rel="alternate" hreflang="ru" href="{{ '/ru/smeta-po-3d-modeli/' | absolute_url }}">
+{% endif %}
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
@@ -19,6 +25,7 @@
   <nav>
     <a href="{{ '/workflows/' | relative_url }}">Workflows</a>
     <a href="{{ '/workflows/10-ai-agent-across-departments.html' | relative_url }}">AI agent</a>
+    <a href="{{ '/workflows/estimate-from-3d-model/' | relative_url }}">3D estimates</a>
     <a href="{{ '/appendix/interface/' | relative_url }}">Interface index</a>
     <a href="{{ '/cases/' | relative_url }}">Cases</a>
     <a href="https://github.com/101-APP/how-to-build-a-unicorn-company">GitHub</a>

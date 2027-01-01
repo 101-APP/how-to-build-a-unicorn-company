@@ -1,7 +1,7 @@
 ---
 title: "Unicorn kompaniyani qanday qurish kerak: ish yuritish qoʻllanmasi va 101 ERP yoʻriqnomalari"
-description: "Ochiq kompaniya qoʻllanmasi: sotuv, smeta, loyiha, pul va bilimlarni qanday yoʻlga qoʻyish hamda har bir boʻlimni kompaniyangizni biladigan sunʼiy intellekt agenti bilan yuritish. 14 bob, 10 ish jarayoni, 205 yoʻriqnoma."
-keywords: "kompaniya qoʻllanmasi, startap qoʻllanmasi, biznes operatsion tizimi, biznes uchun sunʼiy intellekt agenti, kompaniyani qanday boshqarish kerak, 101, qurilish ERP, taʼmirlash biznesi uchun dastur, kompaniya ish yuritish qoʻllanmasi, biznes jarayonlari, CRM, smeta, loyiha hisobi"
+description: "Ochiq kompaniya qoʻllanmasi: sotuv, smeta, loyiha, pul va bilimlarni qanday yoʻlga qoʻyish hamda har bir boʻlimni kompaniyangizni biladigan sunʼiy intellekt agenti bilan yuritish. 14 bob, 11 ish jarayoni, 205 yoʻriqnoma."
+keywords: "kompaniya qoʻllanmasi, startap qoʻllanmasi, biznes operatsion tizimi, biznes uchun sunʼiy intellekt agenti, kompaniyani qanday boshqarish kerak, 101, qurilish ERP, taʼmirlash biznesi uchun dastur, kompaniya ish yuritish qoʻllanmasi, biznes jarayonlari, CRM, smeta, loyiha hisobi, 3D model boʻyicha smeta, sunʼiy intellekt bilan ish hajmini hisoblash"
 lang: uz
 permalink: /uz/
 ---
@@ -29,6 +29,12 @@ Qoʻllanma bitta mexanizm atrofida qurilgan: kompaniya nimani yozib qoʻysa, sun
 
 Uni qanday sozlash kerak, har bir boʻlim uchun soʻrov namunalari bilan: [Har bir boʻlim uchun sunʼiy intellekt agenti](workflows/10-ai-agent-across-departments.md). ChatGPT yoki Claude dan allaqachon foydalanasizmi? Ularni oʻsha maʼlumotlarga ulang: [ChatGPT plagini](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
+## 3D model boʻyicha qurilish smetasi
+
+101 plagini ulangan ChatGPT ga loyihani biriktiring. Yordamchi oʻlchamlari koʻrsatilgan chizmalarni oʻqiydi, IFC formatida 3D model quradi, undan maydon, uzunlik, hajm va sonlarni oladi, ularni oʻz narxlar roʻyxatingiz boʻyicha hisoblaydi va 101 da smeta yaratadi. Avval model, hajmlar va savollarini koʻrsatadi, inson tasdiqlaydi.
+
+[3D model boʻyicha smetani bosqichma-bosqich tuzish (ingliz tilida)](workflows/11-estimate-from-3d-model.md) · [ChatGPT da 101 plaginini ochish](https://chatgpt.com/plugins/plugin_asdk_app_697254461bb0819199d9f896114e1b98?q=101)
+
 ## Bitta buyurtmaning yoʻli
 
 1. Lid keladi va unga masʼul xodim hamda bosqich belgilanadi — [Sotuv va CRM](03-sales-and-crm/README.md)
@@ -41,7 +47,7 @@ Uni qanday sozlash kerak, har bir boʻlim uchun soʻrov namunalari bilan: [Har b
 
 ## Shu yerdan boshlang
 
-- [Ish jarayonlari](workflows/README.md): bitta buyurtmani birinchi liddan foydagacha olib boradigan oʻnta raqamlangan algoritm, har bir qadamda bosiladigan tugmalar bilan.
+- [Ish jarayonlari](workflows/README.md): bitta buyurtmani birinchi liddan foydagacha olib boradigan oʻn bitta raqamlangan algoritm, har bir qadamda bosiladigan tugmalar bilan.
 - [Interfeys koʻrsatkichi](appendix/interface/README.md): 101 ilovasining 1 086 ta tugma, yorliq, maydon va boʻlimi — har birining ruscha nomi, vazifasi va uni tushuntiruvchi yoʻriqnoma bilan.
 - Quyidagi boblar: tamoyil, qoidalar, soʻng mavzu boʻyicha barcha bosqichma-bosqich yoʻriqnomalar.
 
@@ -57,6 +63,7 @@ Uni qanday sozlash kerak, har bir boʻlim uchun soʻrov namunalari bilan: [Har b
 8. [Hujjatlar va yakunlash](workflows/08-documents-and-closing.md)
 9. [Sunʼiy intellekt va integratsiyalar](workflows/09-ai-and-integrations.md)
 10. [Har bir boʻlim uchun sunʼiy intellekt agenti](workflows/10-ai-agent-across-departments.md)
+11. [3D model boʻyicha smeta](workflows/11-estimate-from-3d-model.md)
 
 ## Mundarija
 

@@ -46,7 +46,7 @@ Deals, owners and stages live in the CRM: [From lead to deal](02-lead-to-deal.md
 
 > In the project "Apartment on Lesnaya Street", create an estimate for plastering 80 m² of walls and priming 80 m². Take the items and prices from our price list "Finishing works". If you find several suitable items, show them to me first.
 
-The assistant uses your price list, not market averages: [Price the work](04-price-and-estimate.md).
+The assistant uses your price list, not market averages: [Price the work](04-price-and-estimate.md). From project drawings it can build a 3D model and take the quantities off it: [Estimate from a 3D model](11-estimate-from-3d-model.md).
 
 ### Project management
 

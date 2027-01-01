@@ -1,6 +1,6 @@
 ---
 title: "Business workflows in 101: from the first lead to project profit"
-description: "Ten end-to-end workflows for a construction or renovation company in 101: company setup, CRM, projects, estimates, schedule, accounting, finance, documents, AI and integrations."
+description: "Eleven end-to-end workflows for a construction or renovation company in 101: company setup, CRM, projects, estimates, 3D model takeoff, schedule, accounting, finance, documents, AI and integrations."
 keywords: "101, construction ERP, business processes, workflows, renovation company management"
 lang: en
 permalink: /workflows/
@@ -10,7 +10,7 @@ permalink: /workflows/
 
 [Contents](../README.md) › Workflows
 
-> Ten workflows that take one order through the whole company. Each is a numbered algorithm: who does the step, which button to press, what to check, and a link to the detailed guide.
+> Eleven workflows that take one order through the whole company. Each is a numbered algorithm: who does the step, which button to press, what to check, and a link to the detailed guide.
 
 ## The path of one order
 
@@ -24,6 +24,7 @@ permalink: /workflows/
 8. [Close the project: acceptance certificates, reports for the customer and archive](08-documents-and-closing.md) — How to generate acceptance certificates, reconciliation statements and project reports from recorded data, show progress to the customer and archive the finished project.
 9. [Automate with AI and integrations: assistant, MCP, ChatGPT, API, CRM and 1C](09-ai-and-integrations.md) — How to connect 101 to AI assistants and the tools the team already uses: built-in assistant, Claude and Grok through MCP, the ChatGPT plugin, public API, Bitrix24, amoCRM, 1C, telephony and Yandex Disk.
 10. [An AI agent for every department: how to make AI know your company from the inside](10-ai-agent-across-departments.md) — How to run sales, estimating, projects, site work and finance with the 101 AI assistant: write your rules into the knowledge base, give tasks in plain language, check the result.
+11. [Construction estimate from a 3D model: from project PDF to priced quantities with ChatGPT](11-estimate-from-3d-model.md) — How ChatGPT with the 101 plugin builds an IFC model from the project drawings, takes off quantities and prices them from your price list. [На русском](11-estimate-from-3d-model.ru.md).
 
 ## How to read a workflow
 
@@ -36,7 +37,7 @@ permalink: /workflows/
 
 - Owner: [1](01-set-up-the-company.md), [7](07-control-money-and-profit.md), [9](09-ai-and-integrations.md), [10](10-ai-agent-across-departments.md)
 - Head of sales and managers: [2](02-lead-to-deal.md)
-- Estimator: [4](04-price-and-estimate.md)
+- Estimator: [4](04-price-and-estimate.md), [11](11-estimate-from-3d-model.md)
 - Project manager: [3](03-open-a-project.md), [5](05-plan-and-assign.md), [6](06-record-work-and-money.md), [8](08-documents-and-closing.md)
 - Site foreman and tradespeople: [6](06-record-work-and-money.md)
 

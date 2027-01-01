@@ -40,6 +40,7 @@ permalink: /14-integrations/
 - [From lead to deal: CRM pipeline, sources, distribution and KPI](../workflows/02-lead-to-deal.md)
 - [Automate with AI and integrations](../workflows/09-ai-and-integrations.md)
 - [An AI agent for every department](../workflows/10-ai-agent-across-departments.md)
+- [Construction estimate from a 3D model](../workflows/11-estimate-from-3d-model.md)
 
 ---
 Previous: [13. AI assistant](../13-ai/README.md) · Next: [Subscription and payment](../appendix/billing/README.md) · [Contents](../README.md) · [Workflows](../workflows/README.md) · [Interface index](../appendix/interface/README.md) · [Cases](../cases/README.md) · [Get 101](../GET-101.md)

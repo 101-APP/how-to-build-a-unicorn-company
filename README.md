@@ -1,7 +1,7 @@
 ---
 title: "How to Build a Unicorn Company: operating manual and 101 ERP guides"
-description: "An open company handbook: how to set up sales, estimates, projects, money and knowledge, and run every department with an AI agent that knows your company. 14 chapters, 10 workflows, 205 guides."
-keywords: "company handbook, startup playbook, business operating system, AI agent for business, how to run a company, 101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting"
+description: "An open company handbook: how to set up sales, estimates, projects, money and knowledge, and run every department with an AI agent that knows your company. 14 chapters, 11 workflows, 205 guides."
+keywords: "company handbook, startup playbook, business operating system, AI agent for business, how to run a company, 101, construction ERP, renovation business software, company operating manual, business processes, CRM, estimates, project accounting, construction estimate from 3D model, quantity takeoff with AI"
 lang: en
 permalink: /
 ---
@@ -29,6 +29,12 @@ The handbook is built around one mechanism: what the company writes down, the AI
 
 How to set it up, with prompts for each department: [An AI agent for every department](workflows/10-ai-agent-across-departments.md). Already use ChatGPT or Claude? Connect them to the same data: [ChatGPT plugin](14-integrations/chatgpt-plugin.md), [MCP](14-integrations/mcp.md).
 
+## Construction estimates from a 3D model
+
+Attach the design project to ChatGPT with the 101 plugin. The assistant reads the dimensioned drawings, builds a 3D model in the IFC format, takes areas, lengths, volumes and counts off it, prices them from your own price list and creates the estimate in 101. It shows the model, the quantities and its questions first; a person confirms.
+
+[How to get an estimate from a 3D model, step by step](workflows/11-estimate-from-3d-model.md) · [Open the 101 plugin in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_697254461bb0819199d9f896114e1b98?q=101)
+
 ## The path of one order
 
 1. A lead comes in and gets an owner and a stage — [Sales and CRM](03-sales-and-crm/README.md)
@@ -41,7 +47,7 @@ How to set it up, with prompts for each department: [An AI agent for every depar
 
 ## Start here
 
-- [Workflows](workflows/README.md): ten numbered algorithms that take one order from the first lead to profit, with the buttons to press at each step.
+- [Workflows](workflows/README.md): eleven numbered algorithms that take one order from the first lead to profit, with the buttons to press at each step.
 - [Interface index](appendix/interface/README.md): 1,086 buttons, tabs, fields and sections of the 101 app, each with its Russian label, what it does and the guide that explains it.
 - Chapters below: a principle, the rules, then every step-by-step guide on the topic.
 
@@ -57,6 +63,7 @@ How to set it up, with prompts for each department: [An AI agent for every depar
 8. [Documents and closing](workflows/08-documents-and-closing.md)
 9. [AI and integrations](workflows/09-ai-and-integrations.md)
 10. [An AI agent for every department](workflows/10-ai-agent-across-departments.md)
+11. [Estimate from a 3D model](workflows/11-estimate-from-3d-model.md)
 
 ## Contents
 
